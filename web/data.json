@@ -4,8 +4,8 @@
     "commune": "Dunières",
     "code_postal": "43220",
     "intercommunalite": "Haut Pays du Velay Communauté",
-    "generated_at": "2026-11-28T14:48:43.417359+01:00",
-    "reference_date": "2026-11-28",
+    "generated_at": "2026-11-29T14:55:25.350061+01:00",
+    "reference_date": "2026-11-29",
     "degraded_mode": false,
     "sliding_window": {
       "retrospective_days": 7,
@@ -42,13 +42,13 @@
     },
     "counts": {
       "total_analyzed": 15,
-      "total_accepted": 17,
+      "total_accepted": 19,
       "total_rejected": 5,
       "total_out_of_window": 1,
-      "preserved_from_previous": 8,
-      "retrospective": 12,
-      "today": 2,
-      "upcoming": 3,
+      "preserved_from_previous": 10,
+      "retrospective": 14,
+      "today": 1,
+      "upcoming": 4,
       "high_importance_today": 0
     }
   },
@@ -65,15 +65,17 @@
       "lacommere43_86646",
       "illiwap_dunieres_coupure-d-eau-le-26-11-2026-1-1",
       "leprogres_haute_loire_d0269652c5",
-      "illiwap_dunieres_coworking-qui-nous-rejoint-en-2026-0-49"
-    ],
-    "today": [
+      "illiwap_dunieres_coworking-qui-nous-rejoint-en-2026-0-49",
       "illiwap_dunieres_tripes-saucisses-sapeurs-pompiers-28-11-2026-dunieres-3",
       "lacommere43_86654"
     ],
+    "today": [
+      "lacommere43_86351"
+    ],
     "upcoming": [
-      "lacommere43_86351",
       "illiwap_dunieres_mon-sapin-mon-village-mon-noel-1-4",
+      "illiwap_dunieres_festivites-de-noel-37",
+      "lacommere43_86685",
       "illiwap_dunieres_circulation-interdite-secteur-de-l-eglise-4-12-de-17h-a-19h"
     ]
   },
@@ -502,7 +504,7 @@
         "start": "2026-11-28",
         "end": null,
         "is_period": false,
-        "bucket": "today"
+        "bucket": "retrospective"
       },
       "timing": {
         "start_time": "09:00",
@@ -535,7 +537,7 @@
         "start": "2026-11-28",
         "end": null,
         "is_period": false,
-        "bucket": "today"
+        "bucket": "retrospective"
       },
       "timing": {
         "start_time": null,
@@ -568,7 +570,7 @@
         "start": "2026-11-29",
         "end": null,
         "is_period": false,
-        "bucket": "upcoming"
+        "bucket": "today"
       },
       "timing": {
         "start_time": null,
@@ -612,6 +614,94 @@
       },
       "location": "Mairie\n- Dans les écoles",
       "importance": "normal",
+      "has_attachment": false,
+      "attachment_type": null,
+      "attachment_data": null
+    },
+    {
+      "id": "illiwap_dunieres_festivites-de-noel-37",
+      "title": "Festivités de Noël",
+      "summary": "Mardi 1er décembre à 16h45 place de la bobine ouverture du calendrier de l'avent ainsi que mercredi et jeudi à la même heure. vendredi 4 soirée exceptionnelle avec à 18h l'embrasement de l'église et une animation par Velay Synergie suivi d'un troquet place…",
+      "full_content": "Mardi 1er décembre à 16h45 place de la bobine ouverture du calendrier de l'avent ainsi que mercredi et jeudi à la même heure.\nvendredi 4 soirée exceptionnelle avec à 18h l'embrasement de l'église et une animation par Velay Synergie suivi d'un troquet place du gymnase au profit du CCAS.\nLa rue du stade sera fermée de 17h à 19h une déviation sera mise en place par la route de St Pal.",
+      "is_press_excerpt": false,
+      "content_type": "info",
+      "category": "Travaux & Voirie",
+      "badge": "Arrêté / Travaux",
+      "price": null,
+      "source_id": "illiwap_dunieres",
+      "source_name": "Illiwap Mairie de Dunières",
+      "source_url": "https://station.illiwap.com/fr/public/43087/actu/festivites-de-noel-37",
+      "image_url": "https://station.illiwap.com/media/cache/resolve/vignette_alerte_media/uploads/alertes/documents/aSOjLzHKMu1RqDDXWqva3Y8DsVY1So84t6OGO3yfyXk.jpg",
+      "dates": {
+        "start": "2026-12-01",
+        "end": null,
+        "is_period": false,
+        "bucket": "upcoming"
+      },
+      "timing": {
+        "start_time": "16:45",
+        "end_time": null,
+        "duration_minutes": null,
+        "all_day": false,
+        "slots": [
+          {
+            "start_time": "16:45",
+            "end_time": null,
+            "duration_minutes": null
+          },
+          {
+            "start_time": "17:00",
+            "end_time": "19:00",
+            "duration_minutes": 120
+          }
+        ]
+      },
+      "location": "Dunières / Haut Pays du Velay",
+      "importance": "high",
+      "has_attachment": false,
+      "attachment_type": null,
+      "attachment_data": null
+    },
+    {
+      "id": "lacommere43_86685",
+      "title": "Dunières : le calendrier de l'Avent débute mardi, un embrasement de l'église prévu samedi",
+      "summary": "Les festivités de Noël débutent à Dunières mardi 1er décembre à 16 h 45 pour l'ouverture du calendrier de l'Avent place de la Bobine. Puis mercredi et jeudi au même horaire.",
+      "full_content": null,
+      "is_press_excerpt": true,
+      "content_type": "info",
+      "category": "Travaux & Voirie",
+      "badge": "Arrêté / Travaux",
+      "price": null,
+      "source_id": "lacommere43",
+      "source_name": "La Commère 43",
+      "source_url": "https://www.lacommere43.fr/pays-de-montfaucon/item/86685-dunieres-le-calendrier-de-l-avent-debute-mardi-un-embrasement-de-l-eglise-prevu-samedi.html",
+      "image_url": "https://www.lacommere43.fr/media/k2/items/cache/701fc3bf5c548aae335cbd216402bf79_M.jpg",
+      "dates": {
+        "start": "2026-12-01",
+        "end": null,
+        "is_period": false,
+        "bucket": "upcoming"
+      },
+      "timing": {
+        "start_time": "16:45",
+        "end_time": null,
+        "duration_minutes": null,
+        "all_day": false,
+        "slots": [
+          {
+            "start_time": "16:45",
+            "end_time": null,
+            "duration_minutes": null
+          },
+          {
+            "start_time": "17:00",
+            "end_time": "19:00",
+            "duration_minutes": 120
+          }
+        ]
+      },
+      "location": "Dunières",
+      "importance": "high",
       "has_attachment": false,
       "attachment_type": null,
       "attachment_data": null
