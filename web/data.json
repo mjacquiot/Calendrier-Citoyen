@@ -4,8 +4,8 @@
     "commune": "Dunières",
     "code_postal": "43220",
     "intercommunalite": "Haut Pays du Velay Communauté",
-    "generated_at": "2026-11-29T14:55:25.350061+01:00",
-    "reference_date": "2026-11-29",
+    "generated_at": "2026-11-30T17:28:18.541656+01:00",
+    "reference_date": "2026-11-30",
     "degraded_mode": false,
     "sliding_window": {
       "retrospective_days": 7,
@@ -16,7 +16,7 @@
       "gemini_ok": 0,
       "gemini_fallback": 0,
       "cache_hits": 0,
-      "heuristic_only": 15
+      "heuristic_only": 16
     },
     "sources_health": {
       "illiwap_dunieres": {
@@ -41,21 +41,19 @@
       }
     },
     "counts": {
-      "total_analyzed": 15,
+      "total_analyzed": 16,
       "total_accepted": 19,
-      "total_rejected": 5,
-      "total_out_of_window": 1,
+      "total_rejected": 4,
+      "total_out_of_window": 3,
       "preserved_from_previous": 10,
-      "retrospective": 14,
-      "today": 1,
-      "upcoming": 4,
+      "retrospective": 13,
+      "today": 3,
+      "upcoming": 3,
       "high_importance_today": 0
     }
   },
   "buckets": {
     "retrospective": [
-      "illiwap_comcom_theatre-d-objets-le-mystere-leon-plouhinec",
-      "leprogres_haute_loire_616e8deb08",
       "lacommere43_86532",
       "illiwap_comcom_atelier-bien-etre-soutenir-l-immunite-par-des-solutions",
       "lacommere43_86569",
@@ -67,85 +65,21 @@
       "leprogres_haute_loire_d0269652c5",
       "illiwap_dunieres_coworking-qui-nous-rejoint-en-2026-0-49",
       "illiwap_dunieres_tripes-saucisses-sapeurs-pompiers-28-11-2026-dunieres-3",
-      "lacommere43_86654"
-    ],
-    "today": [
+      "lacommere43_86654",
       "lacommere43_86351"
     ],
-    "upcoming": [
+    "today": [
       "illiwap_dunieres_mon-sapin-mon-village-mon-noel-1-4",
-      "illiwap_dunieres_festivites-de-noel-37",
+      "illiwap_dunieres_permanences-associatives-a-la-mda-pour-le-mois-de-decembre-7",
+      "illiwap_dunieres_reunions-d-information-sur-l-accueil-familial-adulte-7"
+    ],
+    "upcoming": [
       "lacommere43_86685",
+      "illiwap_dunieres_festivites-de-noel-37",
       "illiwap_dunieres_circulation-interdite-secteur-de-l-eglise-4-12-de-17h-a-19h"
     ]
   },
   "all_events": [
-    {
-      "id": "illiwap_comcom_theatre-d-objets-le-mystere-leon-plouhinec",
-      "title": "Théâtre d’objets « Le Mystère Léon Plouhinec »",
-      "summary": "Dimanche 22 novembre, 16h Théâtre d’objets « Le Mystère Léon Plouhinec » par la Compagnie des Étourneaux Il n’a jamais quitté son phare. Et pourtant, tout le monde le cherche !",
-      "full_content": "Dimanche 22 novembre, 16h\nThéâtre d’objets « Le Mystère Léon Plouhinec » par la Compagnie des Étourneaux\nIl n’a jamais quitté son phare. Et pourtant, tout le monde le cherche ! Léon Plouhinec est gardien de phare, mais dans ses lettres défilent un cosmonaute russe, des agents secrets anglais et des collectionneurs de parfum. Jusqu’au jour où sa disparition est annoncée sur les ondes de Radio Méduse. La commissaire Pantin reprend alors l’enquête depuis le début. Un spectacle loufoque et poétique, entre théâtre, musique et papier découpé, adapté de l’album de Judith Chomel.\n📍 Salle Renaissance, Montfaucon-en-Velay\n🗓️ Dimanche 22 novembre à 16h\n⏱️ Durée : 1h\n🎟️ Adulte : 10 €, tarif réduit (12-17 ans, étudiants, demandeurs d’emploi) : 6 €, gratuit pour les moins de 12 ans\n👨‍👩‍👧 Dès 6 ans\n✅ Billets en vente à l'office de tourisme uniquement\n📞 Office de Tourisme de Montfaucon-en-Velay : 04 71 59 95 73",
-      "is_press_excerpt": false,
-      "content_type": "event",
-      "category": "Culture & Patrimoine",
-      "badge": "Culture",
-      "price": "10 €",
-      "source_id": "illiwap_comcom",
-      "source_name": "Illiwap Haut Pays du Velay Communauté",
-      "source_url": "https://station.illiwap.com/fr/public/haut-pays-du-velay-communaute/actu/theatre-d-objets-le-mystere-leon-plouhinec",
-      "image_url": "https://station.illiwap.com/media/cache/resolve/vignette_alerte_media/uploads/alertes/documents/Bey9s3-4m12QVpQmBr6vuR_2y8Gc4zCBnadNztaxXzA.jpg",
-      "dates": {
-        "start": "2026-11-22",
-        "end": null,
-        "is_period": false,
-        "bucket": "retrospective"
-      },
-      "timing": {
-        "start_time": "16:00",
-        "end_time": "17:00",
-        "duration_minutes": 60,
-        "all_day": false,
-        "slots": []
-      },
-      "location": "Salle Renaissance, Montfaucon-en-Velay",
-      "importance": "normal",
-      "has_attachment": false,
-      "attachment_type": null,
-      "attachment_data": null
-    },
-    {
-      "id": "leprogres_haute_loire_616e8deb08",
-      "title": "Haute-Loire. Il y a 60 ans, à Saint-Bonnet, le combat quotidien du « facteur des neiges » face à la Burle",
-      "summary": "En novembre 1966, les hauts plateaux du Vivarais et des Boutières croulaient sous la neige. Pas de quoi effrayer le « facteur des neiges » qui, chaque jour, ouvrait les congères pour amener le courrier de Montfaucon-en-Velay jusqu’à Saint-Bonnet-le-Froid.",
-      "full_content": null,
-      "is_press_excerpt": true,
-      "content_type": "alert",
-      "category": "Alertes & Météo",
-      "badge": "Alerte Publique",
-      "price": null,
-      "source_id": "leprogres_haute_loire",
-      "source_name": "Le Progrès - Haute-Loire",
-      "source_url": "https://www.leprogres.fr/economie/2026/11/18/il-y-a-60-ans-a-saint-bonnet-le-combat-quotidien-du-facteur-des-neiges-face-a-la-burle",
-      "image_url": null,
-      "dates": {
-        "start": "2026-11-22",
-        "end": null,
-        "is_period": false,
-        "bucket": "retrospective"
-      },
-      "timing": {
-        "start_time": null,
-        "end_time": null,
-        "duration_minutes": null,
-        "all_day": true,
-        "slots": []
-      },
-      "location": "Saint-Bonnet-le-Froid",
-      "importance": "high",
-      "has_attachment": false,
-      "attachment_type": null,
-      "attachment_data": null
-    },
     {
       "id": "lacommere43_86532",
       "title": "Semaine de l'industrie : les collégiens de Dunières plongent au cœur de la haute technologie chez CICOR",
@@ -570,7 +504,7 @@
         "start": "2026-11-29",
         "end": null,
         "is_period": false,
-        "bucket": "today"
+        "bucket": "retrospective"
       },
       "timing": {
         "start_time": null,
@@ -603,7 +537,7 @@
         "start": "2026-11-30",
         "end": null,
         "is_period": false,
-        "bucket": "upcoming"
+        "bucket": "today"
       },
       "timing": {
         "start_time": "16:30",
@@ -614,6 +548,116 @@
       },
       "location": "Mairie\n- Dans les écoles",
       "importance": "normal",
+      "has_attachment": false,
+      "attachment_type": null,
+      "attachment_data": null
+    },
+    {
+      "id": "illiwap_dunieres_permanences-associatives-a-la-mda-pour-le-mois-de-decembre-7",
+      "title": "Permanences associatives à la MDA pour le mois de Décembre !",
+      "summary": "La Maison Départementale de l’Autonomie met en place des permanences associatives / partenariales afin de renforcer l’information et l’accompagnement des personnes en situation de handicap, des personnes âgées et de leurs proches.",
+      "full_content": "La Maison Départementale de l’Autonomie met en place des permanences associatives / partenariales afin de renforcer l’information et l’accompagnement des personnes en situation de handicap, des personnes âgées et de leurs proches.\nCes permanences permettront aux usagers de rencontrer des associations locales, d’obtenir des conseils et d’être orientés selon leurs besoins.\n* Consultez le calendrier des permanences en pièce jointe.\n* Lieu : Maison Départementale de l’Autonomie (78 bis, Avenue Mar échal Foch – 43000 Le Puy-en-Velay)\nPour plus d’informations, vous pouvez contacter la MDA : 04 71 07 21 80",
+      "is_press_excerpt": false,
+      "content_type": "info",
+      "category": "Services & Déchets",
+      "badge": "Service Public",
+      "price": null,
+      "source_id": "illiwap_dunieres",
+      "source_name": "Illiwap Mairie de Dunières",
+      "source_url": "https://station.illiwap.com/fr/public/43087/actu/permanences-associatives-a-la-mda-pour-le-mois-de-decembre-7",
+      "image_url": "https://station.illiwap.com/media/cache/resolve/vignette_alerte_media/uploads/alertes/documents/miniatures/6b084e8093138902054028.jpg",
+      "dates": {
+        "start": "2026-11-30",
+        "end": null,
+        "is_period": false,
+        "bucket": "today"
+      },
+      "timing": {
+        "start_time": null,
+        "end_time": null,
+        "duration_minutes": null,
+        "all_day": true,
+        "slots": []
+      },
+      "location": "Dunières / Haut Pays du Velay",
+      "importance": "normal",
+      "has_attachment": false,
+      "attachment_type": null,
+      "attachment_data": null
+    },
+    {
+      "id": "illiwap_dunieres_reunions-d-information-sur-l-accueil-familial-adulte-7",
+      "title": "Réunions d'information sur l'accueil familial adulte",
+      "summary": "Lire la suite",
+      "full_content": "Lire la suite",
+      "is_press_excerpt": false,
+      "content_type": "event",
+      "category": "Manifestations & Vie Associative",
+      "badge": "Animation",
+      "price": null,
+      "source_id": "illiwap_dunieres",
+      "source_name": "Illiwap Mairie de Dunières",
+      "source_url": "https://station.illiwap.com/fr/public/43087/actu/reunions-d-information-sur-l-accueil-familial-adulte-7",
+      "image_url": "https://station.illiwap.com/media/cache/resolve/vignette_alerte_media/uploads/alertes/documents/miniatures/6af330614b97d242207217.jpg",
+      "dates": {
+        "start": "2026-11-30",
+        "end": null,
+        "is_period": false,
+        "bucket": "today"
+      },
+      "timing": {
+        "start_time": null,
+        "end_time": null,
+        "duration_minutes": null,
+        "all_day": true,
+        "slots": []
+      },
+      "location": "Dunières / Haut Pays du Velay",
+      "importance": "normal",
+      "has_attachment": false,
+      "attachment_type": null,
+      "attachment_data": null
+    },
+    {
+      "id": "lacommere43_86685",
+      "title": "Dunières : le calendrier de l'Avent débute mardi, un embrasement de l'église prévu vendredi",
+      "summary": "Les festivités de Noël débutent à Dunières mardi 1er décembre à 16 h 45 pour l'ouverture du calendrier de l'Avent place de la Bobine. Puis mercredi et jeudi au même horaire.",
+      "full_content": null,
+      "is_press_excerpt": true,
+      "content_type": "info",
+      "category": "Travaux & Voirie",
+      "badge": "Arrêté / Travaux",
+      "price": null,
+      "source_id": "lacommere43",
+      "source_name": "La Commère 43",
+      "source_url": "https://www.lacommere43.fr/pays-de-montfaucon/item/86685-dunieres-le-calendrier-de-l-avent-debute-mardi-un-embrasement-de-l-eglise-prevu-samedi.html",
+      "image_url": "https://www.lacommere43.fr/media/k2/items/cache/701fc3bf5c548aae335cbd216402bf79_M.jpg",
+      "dates": {
+        "start": "2026-12-01",
+        "end": null,
+        "is_period": false,
+        "bucket": "upcoming"
+      },
+      "timing": {
+        "start_time": "16:45",
+        "end_time": null,
+        "duration_minutes": null,
+        "all_day": false,
+        "slots": [
+          {
+            "start_time": "16:45",
+            "end_time": null,
+            "duration_minutes": null
+          },
+          {
+            "start_time": "17:00",
+            "end_time": "19:00",
+            "duration_minutes": 120
+          }
+        ]
+      },
+      "location": "Dunières",
+      "importance": "high",
       "has_attachment": false,
       "attachment_type": null,
       "attachment_data": null
@@ -657,50 +701,6 @@
         ]
       },
       "location": "Dunières / Haut Pays du Velay",
-      "importance": "high",
-      "has_attachment": false,
-      "attachment_type": null,
-      "attachment_data": null
-    },
-    {
-      "id": "lacommere43_86685",
-      "title": "Dunières : le calendrier de l'Avent débute mardi, un embrasement de l'église prévu samedi",
-      "summary": "Les festivités de Noël débutent à Dunières mardi 1er décembre à 16 h 45 pour l'ouverture du calendrier de l'Avent place de la Bobine. Puis mercredi et jeudi au même horaire.",
-      "full_content": null,
-      "is_press_excerpt": true,
-      "content_type": "info",
-      "category": "Travaux & Voirie",
-      "badge": "Arrêté / Travaux",
-      "price": null,
-      "source_id": "lacommere43",
-      "source_name": "La Commère 43",
-      "source_url": "https://www.lacommere43.fr/pays-de-montfaucon/item/86685-dunieres-le-calendrier-de-l-avent-debute-mardi-un-embrasement-de-l-eglise-prevu-samedi.html",
-      "image_url": "https://www.lacommere43.fr/media/k2/items/cache/701fc3bf5c548aae335cbd216402bf79_M.jpg",
-      "dates": {
-        "start": "2026-12-01",
-        "end": null,
-        "is_period": false,
-        "bucket": "upcoming"
-      },
-      "timing": {
-        "start_time": "16:45",
-        "end_time": null,
-        "duration_minutes": null,
-        "all_day": false,
-        "slots": [
-          {
-            "start_time": "16:45",
-            "end_time": null,
-            "duration_minutes": null
-          },
-          {
-            "start_time": "17:00",
-            "end_time": "19:00",
-            "duration_minutes": 120
-          }
-        ]
-      },
-      "location": "Dunières",
       "importance": "high",
       "has_attachment": false,
       "attachment_type": null,
