@@ -4,8 +4,8 @@
     "commune": "Dunières",
     "code_postal": "43220",
     "intercommunalite": "Haut Pays du Velay Communauté",
-    "generated_at": "2026-12-02T00:23:27.323306+01:00",
-    "reference_date": "2026-12-02",
+    "generated_at": "2026-12-03T05:31:28.389135+01:00",
+    "reference_date": "2026-12-03",
     "degraded_mode": false,
     "sliding_window": {
       "retrospective_days": 7,
@@ -42,13 +42,13 @@
     },
     "counts": {
       "total_analyzed": 17,
-      "total_accepted": 16,
-      "total_rejected": 4,
+      "total_accepted": 19,
+      "total_rejected": 3,
       "total_out_of_window": 5,
-      "preserved_from_previous": 8,
-      "retrospective": 15,
+      "preserved_from_previous": 10,
+      "retrospective": 16,
       "today": 0,
-      "upcoming": 1,
+      "upcoming": 3,
       "high_importance_today": 0
     }
   },
@@ -68,11 +68,14 @@
       "lacommere43_86685",
       "illiwap_dunieres_festivites-de-noel-37",
       "illiwap_comcom_centres-de-loisirs-inscriptions-ouvertes",
-      "leprogres_haute_loire_f7ec20055b"
+      "leprogres_haute_loire_f7ec20055b",
+      "leprogres_haute_loire_df73854ece"
     ],
     "today": [],
     "upcoming": [
-      "illiwap_dunieres_circulation-interdite-secteur-de-l-eglise-4-12-de-17h-a-19h"
+      "illiwap_dunieres_circulation-interdite-secteur-de-l-eglise-4-12-de-17h-a-19h",
+      "illiwap_dunieres_croix-rouge-20-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-2-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-2-1-1-1-1-1-1-1-2",
+      "lacommere43_86752"
     ]
   },
   "all_events": [
@@ -604,6 +607,39 @@
       "attachment_data": null
     },
     {
+      "id": "leprogres_haute_loire_df73854ece",
+      "title": "Dunières. Le groupe Moulinvest a réalisé près de 100 millions d’euros de chiffre d’affaires",
+      "summary": "Le groupe Moulinvest, entre autres propriétaire de la scierie Moulin à Dunières, enregistre une augmentation de près de 5 % de son chiffre d’affaires. Il prévoit par ailleurs plusieurs investissements sur ses différents sites pour continuer de développer son…",
+      "full_content": null,
+      "is_press_excerpt": true,
+      "content_type": "news",
+      "category": "Manifestations & Vie Associative",
+      "badge": "Animation",
+      "price": null,
+      "source_id": "leprogres_haute_loire",
+      "source_name": "Le Progrès - Haute-Loire",
+      "source_url": "https://www.leprogres.fr/economie/2026/12/02/le-groupe-moulinvest-a-realise-pres-de-100-millions-d-euros-de-chiffre-d-affaires",
+      "image_url": null,
+      "dates": {
+        "start": "2026-12-02",
+        "end": null,
+        "is_period": false,
+        "bucket": "retrospective"
+      },
+      "timing": {
+        "start_time": null,
+        "end_time": null,
+        "duration_minutes": null,
+        "all_day": true,
+        "slots": []
+      },
+      "location": "Dunières",
+      "importance": "normal",
+      "has_attachment": false,
+      "attachment_type": null,
+      "attachment_data": null
+    },
+    {
       "id": "illiwap_dunieres_circulation-interdite-secteur-de-l-eglise-4-12-de-17h-a-19h",
       "title": "Circulation interdite secteur de l'Eglise 4/12 de 17h à 19h",
       "summary": "✨ Embrasement de l'Eglise le 4 décembre 2026 à 18h ⚠ Circulation interdite rue du stade, rue du Château et rue de la Chaufferie entre 17h et 19h. 🚷 Périmètre de sécurité autour de l'Eglise, accès piétons interdit de 17h à 19h.",
@@ -643,6 +679,72 @@
       },
       "location": "Dunières / Haut Pays du Velay",
       "importance": "high",
+      "has_attachment": false,
+      "attachment_type": null,
+      "attachment_data": null
+    },
+    {
+      "id": "illiwap_dunieres_croix-rouge-20-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-2-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-2-1-1-1-1-1-1-1-2",
+      "title": "CROIX-ROUGE",
+      "summary": "BOUTIQUE 👕 CROIX ROUGE DUNIERES 👠 Tél: 06 99 36 76 35",
+      "full_content": "BOUTIQUE\n👕 CROIX ROUGE DUNIERES 👠\nTél: 06 99 36 76 35\nGrand choix\nde vêtements de fêtes femme ✨\nde jeux et jouets.\nBoissons Chaudes ☕ et papillottes offertes 🍬\ndu 4 décembre 2026 au 2 janvier 2027\nL'équipe de bénévoles\nSource : Mairie de Dunières",
+      "is_press_excerpt": false,
+      "content_type": "event",
+      "category": "Manifestations & Vie Associative",
+      "badge": "Animation",
+      "price": null,
+      "source_id": "illiwap_dunieres",
+      "source_name": "Illiwap Mairie de Dunières",
+      "source_url": "https://station.illiwap.com/fr/public/43087/actu/croix-rouge-20-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-2-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-2-1-1-1-1-1-1-1-2",
+      "image_url": "https://station.illiwap.com/media/cache/resolve/vignette_alerte_media/charte_public_website/placeholder_actu_pp.png",
+      "dates": {
+        "start": "2026-12-04",
+        "end": null,
+        "is_period": false,
+        "bucket": "upcoming"
+      },
+      "timing": {
+        "start_time": null,
+        "end_time": null,
+        "duration_minutes": null,
+        "all_day": true,
+        "slots": []
+      },
+      "location": "Dunières / Haut Pays du Velay",
+      "importance": "normal",
+      "has_attachment": false,
+      "attachment_type": null,
+      "attachment_data": null
+    },
+    {
+      "id": "lacommere43_86752",
+      "title": "Dunières : le marché de Noël attend 50 exposants dimanche avec des animations",
+      "summary": "Le comité d'animation de Dunières organise le marché de Noël dimanche 6 décembre au boulodrome, de 9 heures à 18 heures. Les organisateurs attendent plus de 50 exposants d'objets divers, décorations, bijoux, idées cadeaux, vaisselle, cosmétique…",
+      "full_content": null,
+      "is_press_excerpt": true,
+      "content_type": "event",
+      "category": "Manifestations & Vie Associative",
+      "badge": "Animation",
+      "price": null,
+      "source_id": "lacommere43",
+      "source_name": "La Commère 43",
+      "source_url": "https://www.lacommere43.fr/pays-de-montfaucon/item/86752-dunieres-le-marche-de-noel-attend-50-exposants-dimanche-avec-des-animations.html",
+      "image_url": "https://www.lacommere43.fr/media/k2/items/cache/629e480335f8fb1288b805dfb03ace5b_M.jpg",
+      "dates": {
+        "start": "2026-12-06",
+        "end": null,
+        "is_period": false,
+        "bucket": "upcoming"
+      },
+      "timing": {
+        "start_time": "09:00",
+        "end_time": "18:00",
+        "duration_minutes": 540,
+        "all_day": false,
+        "slots": []
+      },
+      "location": "Dunières / Haut Pays du Velay",
+      "importance": "normal",
       "has_attachment": false,
       "attachment_type": null,
       "attachment_data": null
