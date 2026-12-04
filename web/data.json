@@ -4,8 +4,8 @@
     "commune": "Dunières",
     "code_postal": "43220",
     "intercommunalite": "Haut Pays du Velay Communauté",
-    "generated_at": "2026-12-03T05:31:28.389135+01:00",
-    "reference_date": "2026-12-03",
+    "generated_at": "2026-12-04T06:41:10.225273+01:00",
+    "reference_date": "2026-12-04",
     "degraded_mode": false,
     "sliding_window": {
       "retrospective_days": 7,
@@ -16,7 +16,7 @@
       "gemini_ok": 0,
       "gemini_fallback": 0,
       "cache_hits": 0,
-      "heuristic_only": 17
+      "heuristic_only": 18
     },
     "sources_health": {
       "illiwap_dunieres": {
@@ -27,7 +27,7 @@
       "illiwap_comcom": {
         "name": "Illiwap Haut Pays du Velay Communauté",
         "status": "ok",
-        "fetched": 3
+        "fetched": 4
       },
       "lacommere43": {
         "name": "La Commère 43",
@@ -41,23 +41,19 @@
       }
     },
     "counts": {
-      "total_analyzed": 17,
-      "total_accepted": 19,
-      "total_rejected": 3,
-      "total_out_of_window": 5,
-      "preserved_from_previous": 10,
-      "retrospective": 16,
-      "today": 0,
-      "upcoming": 3,
-      "high_importance_today": 0
+      "total_analyzed": 18,
+      "total_accepted": 18,
+      "total_rejected": 2,
+      "total_out_of_window": 7,
+      "preserved_from_previous": 9,
+      "retrospective": 14,
+      "today": 2,
+      "upcoming": 2,
+      "high_importance_today": 1
     }
   },
   "buckets": {
     "retrospective": [
-      "illiwap_comcom_calendrier-des-fetes-de-novembre-4",
-      "lacommere43_86646",
-      "illiwap_dunieres_coupure-d-eau-le-26-11-2026-1-1",
-      "leprogres_haute_loire_d0269652c5",
       "illiwap_dunieres_coworking-qui-nous-rejoint-en-2026-0-49",
       "illiwap_dunieres_tripes-saucisses-sapeurs-pompiers-28-11-2026-dunieres-3",
       "lacommere43_86654",
@@ -69,158 +65,20 @@
       "illiwap_dunieres_festivites-de-noel-37",
       "illiwap_comcom_centres-de-loisirs-inscriptions-ouvertes",
       "leprogres_haute_loire_f7ec20055b",
-      "leprogres_haute_loire_df73854ece"
+      "leprogres_haute_loire_df73854ece",
+      "illiwap_dunieres_ag-de-la-peche-1",
+      "illiwap_comcom_decembre-haut-pays-du-velay-ca-se-passe-pres-de-chez"
     ],
-    "today": [],
+    "today": [
+      "illiwap_dunieres_circulation-interdite-secteur-de-l-eglise-4-12-de-17h-a-19h-1",
+      "illiwap_dunieres_croix-rouge-20-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-2-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-2-1-1-1-1-1-1-1-2"
+    ],
     "upcoming": [
-      "illiwap_dunieres_circulation-interdite-secteur-de-l-eglise-4-12-de-17h-a-19h",
-      "illiwap_dunieres_croix-rouge-20-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-2-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-2-1-1-1-1-1-1-1-2",
+      "illiwap_dunieres_fete-de-noel-des-astisans-et-commercants",
       "lacommere43_86752"
     ]
   },
   "all_events": [
-    {
-      "id": "illiwap_comcom_calendrier-des-fetes-de-novembre-4",
-      "title": "Calendrier des fêtes de novembre",
-      "summary": "Le calendrier des fêtes de novembre 2026 est disponible. Retrouvez les animations, spectacles, expositions et ateliers proposés dans les communes du Haut Pays du Velay : https://www.calameo.com/read/001159770add8fb838647 Pour plus d’informations : Haut Pays…",
-      "full_content": "Le calendrier des fêtes de novembre 2026 est disponible. Retrouvez les animations, spectacles, expositions et ateliers proposés dans les communes du Haut Pays du Velay : https://www.calameo.com/read/001159770add8fb838647\nPour plus d’informations : Haut Pays du Velay tourisme, 04 71 59 95 73,\nSource : Haut Pays du Velay communauté\n\n[Détails extraits de la publication Calaméo]\nDocument Calaméo 'Agenda Novembre 2026' (par Haut Pays du Velay tourisme) :\nCalendrier des fêtes, novembre 2026 : Haut Pays du Velay tourisme\n\n8 villages, des dégustations de vins, une foire aux champignons, un gardien de phare qui n’a jamais quitté son phare et des marchés de Noël. Le calendrier de novembre 2026 réunit les",
-      "is_press_excerpt": false,
-      "content_type": "event",
-      "category": "Culture & Patrimoine",
-      "badge": "Culture",
-      "price": null,
-      "source_id": "illiwap_comcom",
-      "source_name": "Illiwap Haut Pays du Velay Communauté",
-      "source_url": "https://station.illiwap.com/fr/public/haut-pays-du-velay-communaute/actu/calendrier-des-fetes-de-novembre-4",
-      "image_url": "https://station.illiwap.com/media/cache/resolve/vignette_alerte_media/uploads/alertes/documents/qN8BW3WUXwJpuEEmFgu-rb0h7lttB5LT.jpg",
-      "dates": {
-        "start": "2026-11-26",
-        "end": null,
-        "is_period": false,
-        "bucket": "retrospective"
-      },
-      "timing": {
-        "start_time": null,
-        "end_time": null,
-        "duration_minutes": null,
-        "all_day": true,
-        "slots": []
-      },
-      "location": "Dunières / Haut Pays du Velay",
-      "importance": "normal",
-      "has_attachment": true,
-      "attachment_type": "calameo",
-      "attachment_data": {
-        "type": "calameo",
-        "bkcode": "001159770add8fb838647",
-        "title": "Agenda Novembre 2026",
-        "author": "Haut Pays du Velay tourisme",
-        "description": "Calendrier des fêtes, novembre 2026 : Haut Pays du Velay tourisme\n\n8 villages, des dégustations de vins, une foire aux champignons, un gardien de phare qui n’a jamais quitté son phare et des marchés de Noël. Le calendrier de novembre 2026 réunit les",
-        "preview_text": "Calendrier des fêtes, novembre 2026 : Haut Pays du Velay tourisme\n\n8 villages, des dégustations de vins, une foire aux champignons, un gardien de phare qui n’a jamais quitté son phare et des marchés de Noël. Le calendrier de novembre 2026 réunit les",
-        "cover_image_url": "https://i.calameoassets.com/261031110200-7cba47eb387a5f610e39e6dcd84b3bb4/large.jpg",
-        "enriched_text": "Document Calaméo 'Agenda Novembre 2026' (par Haut Pays du Velay tourisme) :\nCalendrier des fêtes, novembre 2026 : Haut Pays du Velay tourisme\n\n8 villages, des dégustations de vins, une foire aux champignons, un gardien de phare qui n’a jamais quitté son phare et des marchés de Noël. Le calendrier de novembre 2026 réunit les",
-        "original_url": "https://www.calameo.com/read/001159770add8fb838647"
-      }
-    },
-    {
-      "id": "lacommere43_86646",
-      "title": "Yssingeaux : à la découverte des jardins japonais à l'ESCY avec un maître jardinier nippon",
-      "summary": "Ce jeudi 26 novembre, l'Ensemble scolaire catholique d'Yssingeaux a accueilli Masao Sone, maître jardinier japonais, pour une conférence exceptionnelle consacrée à l'art des jardins japonais.",
-      "full_content": null,
-      "is_press_excerpt": true,
-      "content_type": "news",
-      "category": "Manifestations & Vie Associative",
-      "badge": "Animation",
-      "price": null,
-      "source_id": "lacommere43",
-      "source_name": "La Commère 43",
-      "source_url": "https://www.lacommere43.fr/yssingeaux-les-sucs/item/86646-yssingeaux-a-la-decouverte-des-jardins-japonais-a-l-escy-avec-un-maitre-jardinier-nippon.html",
-      "image_url": "https://www.lacommere43.fr/media/k2/items/cache/ae362dfccc8b44d2d515766a0ff3eac6_M.jpg",
-      "dates": {
-        "start": "2026-11-26",
-        "end": null,
-        "is_period": false,
-        "bucket": "retrospective"
-      },
-      "timing": {
-        "start_time": null,
-        "end_time": null,
-        "duration_minutes": null,
-        "all_day": true,
-        "slots": []
-      },
-      "location": "Dunières / Haut Pays du Velay",
-      "importance": "normal",
-      "has_attachment": false,
-      "attachment_type": null,
-      "attachment_data": null
-    },
-    {
-      "id": "illiwap_dunieres_coupure-d-eau-le-26-11-2026-1-1",
-      "title": "COUPURE D'EAU LE 26/11/2026",
-      "summary": "Source : Mairie de Dunières",
-      "full_content": "Source : Mairie de Dunières",
-      "is_press_excerpt": false,
-      "content_type": "alert",
-      "category": "Alertes & Météo",
-      "badge": "Alerte Publique",
-      "price": null,
-      "source_id": "illiwap_dunieres",
-      "source_name": "Illiwap Mairie de Dunières",
-      "source_url": "https://station.illiwap.com/fr/public/43087/actu/coupure-d-eau-le-26-11-2026-1-1",
-      "image_url": "https://station.illiwap.com/media/cache/resolve/vignette_alerte_media/uploads/alertes/documents/jveScrYmrURn9Q5UX5zEKIBv9yYgY8Vk.JPG",
-      "dates": {
-        "start": "2026-11-26",
-        "end": null,
-        "is_period": false,
-        "bucket": "retrospective"
-      },
-      "timing": {
-        "start_time": null,
-        "end_time": null,
-        "duration_minutes": null,
-        "all_day": true,
-        "slots": []
-      },
-      "location": "Dunières / Haut Pays du Velay",
-      "importance": "high",
-      "has_attachment": false,
-      "attachment_type": null,
-      "attachment_data": null
-    },
-    {
-      "id": "leprogres_haute_loire_d0269652c5",
-      "title": "Haute-Loire. Le gros bras, la nourrice et la tête de réseau : trois hommes condamnés pour trafic de stupéfiants",
-      "summary": "Ce jeudi 26 novembre, trois prévenus comparaissaient pour un trafic de stupéfiants entre Montfaucon-en-Velay et Dunières. Un reconnaît avoir tenu le rôle de nourrice, l’autre avoue à demi-mot avoir revendu.",
-      "full_content": null,
-      "is_press_excerpt": true,
-      "content_type": "news",
-      "category": "Manifestations & Vie Associative",
-      "badge": "Animation",
-      "price": null,
-      "source_id": "leprogres_haute_loire",
-      "source_name": "Le Progrès - Haute-Loire",
-      "source_url": "https://www.leprogres.fr/faits-divers-justice/2026/11/26/trafic-de-stupefiants-pour-qu-il-y-ait-trafic-il-faut-qu-il-y-ait-des-clients",
-      "image_url": null,
-      "dates": {
-        "start": "2026-11-26",
-        "end": null,
-        "is_period": false,
-        "bucket": "retrospective"
-      },
-      "timing": {
-        "start_time": null,
-        "end_time": null,
-        "duration_minutes": null,
-        "all_day": true,
-        "slots": []
-      },
-      "location": "Dunières / Haut Pays du Velay",
-      "importance": "normal",
-      "has_attachment": false,
-      "attachment_type": null,
-      "attachment_data": null
-    },
     {
       "id": "illiwap_dunieres_coworking-qui-nous-rejoint-en-2026-0-49",
       "title": "Coworking : Qui nous rejoint en 2026 ?",
@@ -640,10 +498,86 @@
       "attachment_data": null
     },
     {
-      "id": "illiwap_dunieres_circulation-interdite-secteur-de-l-eglise-4-12-de-17h-a-19h",
+      "id": "illiwap_dunieres_ag-de-la-peche-1",
+      "title": "AG de la pêche",
+      "summary": "Source : Mairie de Dunières",
+      "full_content": "Source : Mairie de Dunières",
+      "is_press_excerpt": false,
+      "content_type": "event",
+      "category": "Manifestations & Vie Associative",
+      "badge": "Animation",
+      "price": null,
+      "source_id": "illiwap_dunieres",
+      "source_name": "Illiwap Mairie de Dunières",
+      "source_url": "https://station.illiwap.com/fr/public/43087/actu/ag-de-la-peche-1",
+      "image_url": "https://station.illiwap.com/media/cache/resolve/vignette_alerte_media/uploads/alertes/documents/miniatures/RJyhS3HSm21UUyctM9cqJXeOLQnIOZID.jpg",
+      "dates": {
+        "start": "2026-12-03",
+        "end": null,
+        "is_period": false,
+        "bucket": "retrospective"
+      },
+      "timing": {
+        "start_time": null,
+        "end_time": null,
+        "duration_minutes": null,
+        "all_day": true,
+        "slots": []
+      },
+      "location": "Dunières / Haut Pays du Velay",
+      "importance": "normal",
+      "has_attachment": false,
+      "attachment_type": null,
+      "attachment_data": null
+    },
+    {
+      "id": "illiwap_comcom_decembre-haut-pays-du-velay-ca-se-passe-pres-de-chez",
+      "title": "Décembre Haut Pays du Velay, ça se passe près de chez",
+      "summary": "Fenêtres de l'Avent, marchés de Noël, embrasements d'église, train de la lettre du Père Noël, feu d'artifice … Tout le programme est dans le Calendrier des fêtes ✨ 👉 https://www.calameo.com/read/001159770cf5cbbcea781",
+      "full_content": "Fenêtres de l'Avent, marchés de Noël, embrasements d'église, train de la lettre du Père Noël, feu d'artifice …\nTout le programme est dans le Calendrier des fêtes ✨\n👉 https://www.calameo.com/read/001159770cf5cbbcea781\n\n[Détails extraits de la publication Calaméo]\nDocument Calaméo 'Agenda Decembre 2026' (par Haut Pays du Velay tourisme) :\nCalendrier des fêtes, décembre 2026 : Haut Pays du Velay tourisme\n\nUn calendrier de l'Avent grandeur nature à Dunières, des marchés de Noël à Riotord et Dunières, un train qui collecte les lettres du Père Noël, un feu d'artifice à Montfaucon-en-Velay le",
+      "is_press_excerpt": false,
+      "content_type": "event",
+      "category": "Manifestations & Vie Associative",
+      "badge": "Animation",
+      "price": null,
+      "source_id": "illiwap_comcom",
+      "source_name": "Illiwap Haut Pays du Velay Communauté",
+      "source_url": "https://station.illiwap.com/fr/public/haut-pays-du-velay-communaute/actu/decembre-haut-pays-du-velay-ca-se-passe-pres-de-chez",
+      "image_url": "https://station.illiwap.com/media/cache/resolve/vignette_alerte_media/uploads/alertes/documents/-On7g2aJm4mZsl8QKHytcAd_D3FX2RR8gqnm7nzrBY8.jpg",
+      "dates": {
+        "start": "2026-12-03",
+        "end": null,
+        "is_period": false,
+        "bucket": "retrospective"
+      },
+      "timing": {
+        "start_time": null,
+        "end_time": null,
+        "duration_minutes": null,
+        "all_day": true,
+        "slots": []
+      },
+      "location": "Dunières",
+      "importance": "normal",
+      "has_attachment": true,
+      "attachment_type": "calameo",
+      "attachment_data": {
+        "type": "calameo",
+        "bkcode": "001159770cf5cbbcea781",
+        "title": "Agenda Decembre 2026",
+        "author": "Haut Pays du Velay tourisme",
+        "description": "Calendrier des fêtes, décembre 2026 : Haut Pays du Velay tourisme\n\nUn calendrier de l'Avent grandeur nature à Dunières, des marchés de Noël à Riotord et Dunières, un train qui collecte les lettres du Père Noël, un feu d'artifice à Montfaucon-en-Velay le",
+        "preview_text": "Calendrier des fêtes, décembre 2026 : Haut Pays du Velay tourisme\n\nUn calendrier de l'Avent grandeur nature à Dunières, des marchés de Noël à Riotord et Dunières, un train qui collecte les lettres du Père Noël, un feu d'artifice à Montfaucon-en-Velay le",
+        "cover_image_url": "https://i.calameoassets.com/261203115448-c6c46ca89a4253e4596dbc47d17e812c/large.jpg",
+        "enriched_text": "Document Calaméo 'Agenda Decembre 2026' (par Haut Pays du Velay tourisme) :\nCalendrier des fêtes, décembre 2026 : Haut Pays du Velay tourisme\n\nUn calendrier de l'Avent grandeur nature à Dunières, des marchés de Noël à Riotord et Dunières, un train qui collecte les lettres du Père Noël, un feu d'artifice à Montfaucon-en-Velay le",
+        "original_url": "https://www.calameo.com/read/001159770cf5cbbcea781"
+      }
+    },
+    {
+      "id": "illiwap_dunieres_circulation-interdite-secteur-de-l-eglise-4-12-de-17h-a-19h-1",
       "title": "Circulation interdite secteur de l'Eglise 4/12 de 17h à 19h",
       "summary": "✨ Embrasement de l'Eglise le 4 décembre 2026 à 18h ⚠ Circulation interdite rue du stade, rue du Château et rue de la Chaufferie entre 17h et 19h. 🚷 Périmètre de sécurité autour de l'Eglise, accès piétons interdit de 17h à 19h.",
-      "full_content": "✨ Embrasement de l'Eglise le 4 décembre 2026 à 18h\n⚠ Circulation interdite rue du stade, rue du Château et rue de la Chaufferie entre 17h et 19h.\n🚷 Périmètre de sécurité autour de l'Eglise, accès piétons interdit de 17h à 19h.\n➡ Déviation VL par la route du Champ et la route de la Vernelle.\n👨‍👨‍👦‍👦Parking du gymnase (côté école Jacques Prévert) réservé aux spectateurs.\n🙏 Merci pour votre vigilance et votre compréhension !",
+      "full_content": "✨ Embrasement de l'Eglise le 4 décembre 2026 à 18h\n⚠ Circulation interdite rue du stade, rue du Château et rue de la Chaufferie entre 17h et 19h.\n🚷 Périmètre de sécurité autour de l'Eglise, accès piétons interdit de 17h à 19h.\n➡ Déviation VL par la route du Champ et la route de la Vernelle.\n👨‍👨‍👦‍👦Parking du gymnase (côté école Jacques Prévert) réservé aux spectateurs.\n🙏 Merci pour votre vigilance et votre compréhension !\nSource : Mairie de Dunières",
       "is_press_excerpt": false,
       "content_type": "info",
       "category": "Travaux & Voirie",
@@ -651,13 +585,13 @@
       "price": null,
       "source_id": "illiwap_dunieres",
       "source_name": "Illiwap Mairie de Dunières",
-      "source_url": "https://station.illiwap.com/fr/public/43087/actu/circulation-interdite-secteur-de-l-eglise-4-12-de-17h-a-19h",
-      "image_url": "https://station.illiwap.com/media/cache/resolve/vignette_alerte_media/uploads/alertes/documents/miniatures/6b06b311e943a512027483.jpg",
+      "source_url": "https://station.illiwap.com/fr/public/43087/actu/circulation-interdite-secteur-de-l-eglise-4-12-de-17h-a-19h-1",
+      "image_url": "https://station.illiwap.com/media/cache/resolve/vignette_alerte_media/uploads/alertes/documents/miniatures/yi-D2OHjgyoG5mq2EiwBvxf1iGynaRS3.jpg",
       "dates": {
         "start": "2026-12-04",
         "end": null,
         "is_period": false,
-        "bucket": "upcoming"
+        "bucket": "today"
       },
       "timing": {
         "start_time": "17:00",
@@ -701,13 +635,46 @@
         "start": "2026-12-04",
         "end": null,
         "is_period": false,
-        "bucket": "upcoming"
+        "bucket": "today"
       },
       "timing": {
         "start_time": null,
         "end_time": null,
         "duration_minutes": null,
         "all_day": true,
+        "slots": []
+      },
+      "location": "Dunières / Haut Pays du Velay",
+      "importance": "normal",
+      "has_attachment": false,
+      "attachment_type": null,
+      "attachment_data": null
+    },
+    {
+      "id": "illiwap_dunieres_fete-de-noel-des-astisans-et-commercants",
+      "title": "Fête de Noël des Astisans et Commerçants 🎄",
+      "summary": "Samedi 5 décembre 2026 Fête de Noël des Artisans et Commerçants Dunièrois 🎅 A partir de 18H",
+      "full_content": "Samedi 5 décembre 2026\nFête de Noël des Artisans et Commerçants Dunièrois 🎅\nA partir de 18H\nSalles annexes de la mairie\nAprès l’ouverture de la fenêtre du calendrier de l’Avent,\nconcert, vin chaud, crêpes, frites et saucisses 🤗",
+      "is_press_excerpt": false,
+      "content_type": "event",
+      "category": "Culture & Patrimoine",
+      "badge": "Culture",
+      "price": null,
+      "source_id": "illiwap_dunieres",
+      "source_name": "Illiwap Mairie de Dunières",
+      "source_url": "https://station.illiwap.com/fr/public/43087/actu/fete-de-noel-des-astisans-et-commercants",
+      "image_url": "https://station.illiwap.com/media/cache/resolve/vignette_alerte_media/charte_public_website/placeholder_actu_pp.png",
+      "dates": {
+        "start": "2026-12-05",
+        "end": null,
+        "is_period": false,
+        "bucket": "upcoming"
+      },
+      "timing": {
+        "start_time": "18:00",
+        "end_time": null,
+        "duration_minutes": null,
+        "all_day": false,
         "slots": []
       },
       "location": "Dunières / Haut Pays du Velay",
