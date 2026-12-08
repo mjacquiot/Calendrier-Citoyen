@@ -4,8 +4,8 @@
     "commune": "Dunières",
     "code_postal": "43220",
     "intercommunalite": "Haut Pays du Velay Communauté",
-    "generated_at": "2026-12-07T17:34:17.838927+01:00",
-    "reference_date": "2026-12-07",
+    "generated_at": "2026-12-08T17:08:45.649184+01:00",
+    "reference_date": "2026-12-08",
     "degraded_mode": false,
     "sliding_window": {
       "retrospective_days": 7,
@@ -42,21 +42,18 @@
     },
     "counts": {
       "total_analyzed": 17,
-      "total_accepted": 21,
+      "total_accepted": 20,
       "total_rejected": 0,
-      "total_out_of_window": 7,
-      "preserved_from_previous": 11,
+      "total_out_of_window": 5,
+      "preserved_from_previous": 8,
       "retrospective": 17,
-      "today": 2,
+      "today": 1,
       "upcoming": 2,
       "high_importance_today": 0
     }
   },
   "buckets": {
     "retrospective": [
-      "illiwap_dunieres_mon-sapin-mon-village-mon-noel-1-4",
-      "illiwap_dunieres_permanences-associatives-a-la-mda-pour-le-mois-de-decembre-7",
-      "illiwap_dunieres_reunions-d-information-sur-l-accueil-familial-adulte-7",
       "lacommere43_86685",
       "illiwap_dunieres_festivites-de-noel-37",
       "illiwap_comcom_centres-de-loisirs-inscriptions-ouvertes",
@@ -70,117 +67,20 @@
       "lacommere43_86834",
       "illiwap_dunieres_fete-de-noel-des-astisans-et-commercants-1-1",
       "lacommere43_86752",
-      "lacommere43_86857"
-    ],
-    "today": [
+      "lacommere43_86857",
       "illiwap_dunieres_animations-decembre-4",
+      "lacommere43_86885",
       "lacommere43_86879"
     ],
+    "today": [
+      "leprogres_haute_loire_7109f68075"
+    ],
     "upcoming": [
-      "leprogres_haute_loire_7109f68075",
-      "illiwap_dunieres_soiree-d-exception-micro-folie-x-opera-national-de-paris"
+      "illiwap_dunieres_soiree-d-exception-micro-folie-x-opera-national-de-paris",
+      "lacommere43_86798"
     ]
   },
   "all_events": [
-    {
-      "id": "illiwap_dunieres_mon-sapin-mon-village-mon-noel-1-4",
-      "title": "MON SAPIN, MON VILLAGE, MON NOËL ! 🎄",
-      "summary": "Les enfants de Dunières, petits créateurs et artistes en herbe, nous avons besoin de vous ! ❤️ Et si cette année, notre sapin de Noël de la place Saint-Martin était décoré grâce à vous ?",
-      "full_content": "Les enfants de Dunières, petits créateurs et artistes en herbe, nous avons besoin de vous ! ❤️\nEt si cette année, notre sapin de Noël de la place Saint-Martin était décoré grâce à vous ?\nNous vous invitons à préparer une jolie décoration de Noël : une boule, une étoile, un petit personnage, ou toute autre création faite maison… Toutes les idées sont les bienvenues !\n🎁 Comment participer ?\n📅 Rendez-vous le lundi 30 novembre à partir de 16 h 30 pour venir accrocher vous-mêmes vos jolies créations sur notre sapin de la place Saint-Martin !\nVous ne pouvez pas être présents ce jour-là ? Pas de souci ! Vous pouvez déposer votre décoration dans l'un des cartons prévus à cet effet :\n- À la mairie\n- Dans les écoles\n✨ Que vous soyez petits ou grands, laissez parler votre imagination et participez à la magie de Noël dans notre village !\nEnsemble, faisons de notre sapin un sapin unique, à l'image de Dunières !\n🎅 À vos créations !\nSource : Mairie de Dunières",
-      "is_press_excerpt": false,
-      "content_type": "event",
-      "category": "Enfance & Jeunesse",
-      "badge": "Enfance",
-      "price": null,
-      "source_id": "illiwap_dunieres",
-      "source_name": "Illiwap Mairie de Dunières",
-      "source_url": "https://station.illiwap.com/fr/public/43087/actu/mon-sapin-mon-village-mon-noel-1-4",
-      "image_url": "https://station.illiwap.com/media/cache/resolve/vignette_alerte_media/uploads/alertes/documents/0gXdFDg-Kdf8A2Mpo2i7yA5HPhTlXrlu.jpg",
-      "dates": {
-        "start": "2026-11-30",
-        "end": null,
-        "is_period": false,
-        "bucket": "retrospective"
-      },
-      "timing": {
-        "start_time": "16:30",
-        "end_time": null,
-        "duration_minutes": null,
-        "all_day": false,
-        "slots": []
-      },
-      "location": "Mairie\n- Dans les écoles",
-      "importance": "normal",
-      "has_attachment": false,
-      "attachment_type": null,
-      "attachment_data": null
-    },
-    {
-      "id": "illiwap_dunieres_permanences-associatives-a-la-mda-pour-le-mois-de-decembre-7",
-      "title": "Permanences associatives à la MDA pour le mois de Décembre !",
-      "summary": "La Maison Départementale de l’Autonomie met en place des permanences associatives / partenariales afin de renforcer l’information et l’accompagnement des personnes en situation de handicap, des personnes âgées et de leurs proches.",
-      "full_content": "La Maison Départementale de l’Autonomie met en place des permanences associatives / partenariales afin de renforcer l’information et l’accompagnement des personnes en situation de handicap, des personnes âgées et de leurs proches.\nCes permanences permettront aux usagers de rencontrer des associations locales, d’obtenir des conseils et d’être orientés selon leurs besoins.\n* Consultez le calendrier des permanences en pièce jointe.\n* Lieu : Maison Départementale de l’Autonomie (78 bis, Avenue Mar échal Foch – 43000 Le Puy-en-Velay)\nPour plus d’informations, vous pouvez contacter la MDA : 04 71 07 21 80",
-      "is_press_excerpt": false,
-      "content_type": "info",
-      "category": "Services & Déchets",
-      "badge": "Service Public",
-      "price": null,
-      "source_id": "illiwap_dunieres",
-      "source_name": "Illiwap Mairie de Dunières",
-      "source_url": "https://station.illiwap.com/fr/public/43087/actu/permanences-associatives-a-la-mda-pour-le-mois-de-decembre-7",
-      "image_url": "https://station.illiwap.com/media/cache/resolve/vignette_alerte_media/uploads/alertes/documents/miniatures/6b084e8093138902054028.jpg",
-      "dates": {
-        "start": "2026-11-30",
-        "end": null,
-        "is_period": false,
-        "bucket": "retrospective"
-      },
-      "timing": {
-        "start_time": null,
-        "end_time": null,
-        "duration_minutes": null,
-        "all_day": true,
-        "slots": []
-      },
-      "location": "Dunières / Haut Pays du Velay",
-      "importance": "normal",
-      "has_attachment": false,
-      "attachment_type": null,
-      "attachment_data": null
-    },
-    {
-      "id": "illiwap_dunieres_reunions-d-information-sur-l-accueil-familial-adulte-7",
-      "title": "Réunions d'information sur l'accueil familial adulte",
-      "summary": "Lire la suite",
-      "full_content": "Lire la suite",
-      "is_press_excerpt": false,
-      "content_type": "event",
-      "category": "Manifestations & Vie Associative",
-      "badge": "Animation",
-      "price": null,
-      "source_id": "illiwap_dunieres",
-      "source_name": "Illiwap Mairie de Dunières",
-      "source_url": "https://station.illiwap.com/fr/public/43087/actu/reunions-d-information-sur-l-accueil-familial-adulte-7",
-      "image_url": "https://station.illiwap.com/media/cache/resolve/vignette_alerte_media/uploads/alertes/documents/miniatures/6af330614b97d242207217.jpg",
-      "dates": {
-        "start": "2026-11-30",
-        "end": null,
-        "is_period": false,
-        "bucket": "retrospective"
-      },
-      "timing": {
-        "start_time": null,
-        "end_time": null,
-        "duration_minutes": null,
-        "all_day": true,
-        "slots": []
-      },
-      "location": "Dunières / Haut Pays du Velay",
-      "importance": "normal",
-      "has_attachment": false,
-      "attachment_type": null,
-      "attachment_data": null
-    },
     {
       "id": "lacommere43_86685",
       "title": "Dunières : le calendrier de l'Avent débute mardi, un embrasement de l'église prévu vendredi",
@@ -704,7 +604,7 @@
         "start": "2026-12-07",
         "end": null,
         "is_period": false,
-        "bucket": "today"
+        "bucket": "retrospective"
       },
       "timing": {
         "start_time": null,
@@ -730,6 +630,39 @@
       }
     },
     {
+      "id": "lacommere43_86885",
+      "title": "Dunières : le sourire et les dents bien lavées pour les écoliers de Jacques-Prévert",
+      "summary": "Dans le cadre du parcours santé et du programme national de prévention « M’T dents » porté par l’Assurance Maladie, les élèves de la classe de GS- CE1 de l'école Jacques-Prévert de Dunières ont reçu la visite d'un professionnel de la santé bucco-dentaire.",
+      "full_content": null,
+      "is_press_excerpt": true,
+      "content_type": "news",
+      "category": "Enfance & Jeunesse",
+      "badge": "Enfance",
+      "price": null,
+      "source_id": "lacommere43",
+      "source_name": "La Commère 43",
+      "source_url": "https://www.lacommere43.fr/pays-de-montfaucon/item/86885-dunieres-le-sourire-et-les-dents-bien-lavees-pour-les-ecoliers-de-jacques-prevert.html",
+      "image_url": "https://www.lacommere43.fr/media/k2/items/cache/43967fbd87a67188059abfcf5329c484_M.jpg",
+      "dates": {
+        "start": "2026-12-07",
+        "end": null,
+        "is_period": false,
+        "bucket": "retrospective"
+      },
+      "timing": {
+        "start_time": null,
+        "end_time": null,
+        "duration_minutes": null,
+        "all_day": true,
+        "slots": []
+      },
+      "location": "Dunières / Haut Pays du Velay",
+      "importance": "normal",
+      "has_attachment": false,
+      "attachment_type": null,
+      "attachment_data": null
+    },
+    {
       "id": "lacommere43_86879",
       "title": "Montfaucon-en-Velay : l'action des pompiers a augmenté de près de 7 % en 2026",
       "summary": "L'année qui s'achève, à une fois de plus, mis le centre de secours de Montfaucon-en-Velay à contribution. Les pompiers ont réalisé 376 interventions, qu’il s’agisse de secours à la personne, d’incendies ou d’opérations diverses.",
@@ -747,7 +680,7 @@
         "start": "2026-12-07",
         "end": null,
         "is_period": false,
-        "bucket": "today"
+        "bucket": "retrospective"
       },
       "timing": {
         "start_time": null,
@@ -780,7 +713,7 @@
         "start": "2026-12-08",
         "end": null,
         "is_period": false,
-        "bucket": "upcoming"
+        "bucket": "today"
       },
       "timing": {
         "start_time": null,
@@ -832,6 +765,39 @@
             "duration_minutes": null
           }
         ]
+      },
+      "location": "Dunières / Haut Pays du Velay",
+      "importance": "normal",
+      "has_attachment": false,
+      "attachment_type": null,
+      "attachment_data": null
+    },
+    {
+      "id": "lacommere43_86798",
+      "title": "Dunières : elle organise une collecte de jouets pour des enfants malades et hospitalisés",
+      "summary": "Celia Ferrapie vient de créer l'association Une Pluie d'étoiles et organise sa première collecte de jouets pour enfants malades et hospitalisés. L'association Une Pluie d'étoiles est une association qui a pour but de collecter des dons, des jouets où cadeaux…",
+      "full_content": null,
+      "is_press_excerpt": true,
+      "content_type": "news",
+      "category": "Manifestations & Vie Associative",
+      "badge": "Animation",
+      "price": null,
+      "source_id": "lacommere43",
+      "source_name": "La Commère 43",
+      "source_url": "https://www.lacommere43.fr/pays-de-montfaucon/item/86798-dunieres-elle-organise-une-collecte-de-jouets-pour-des-enfants-malades-et-hospitalises.html",
+      "image_url": "https://www.lacommere43.fr/media/k2/items/cache/7f6d97582fd7dac9f22f19c041dcea23_M.jpg",
+      "dates": {
+        "start": "2026-12-15",
+        "end": null,
+        "is_period": false,
+        "bucket": "upcoming"
+      },
+      "timing": {
+        "start_time": null,
+        "end_time": null,
+        "duration_minutes": null,
+        "all_day": true,
+        "slots": []
       },
       "location": "Dunières / Haut Pays du Velay",
       "importance": "normal",
