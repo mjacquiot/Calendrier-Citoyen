@@ -4,8 +4,8 @@
     "commune": "Dunières",
     "code_postal": "43220",
     "intercommunalite": "Haut Pays du Velay Communauté",
-    "generated_at": "2026-12-09T19:38:17.797214+01:00",
-    "reference_date": "2026-12-09",
+    "generated_at": "2026-12-10T21:29:50.496594+01:00",
+    "reference_date": "2026-12-10",
     "degraded_mode": false,
     "sliding_window": {
       "retrospective_days": 7,
@@ -42,19 +42,18 @@
     },
     "counts": {
       "total_analyzed": 18,
-      "total_accepted": 19,
+      "total_accepted": 20,
       "total_rejected": 0,
-      "total_out_of_window": 6,
+      "total_out_of_window": 5,
       "preserved_from_previous": 7,
-      "retrospective": 14,
-      "today": 3,
+      "retrospective": 16,
+      "today": 2,
       "upcoming": 2,
-      "high_importance_today": 2
+      "high_importance_today": 0
     }
   },
   "buckets": {
     "retrospective": [
-      "leprogres_haute_loire_df73854ece",
       "lacommere43_86817",
       "illiwap_comcom_decembre-haut-pays-du-velay-ca-se-passe-pres-de-chez",
       "illiwap_dunieres_ag-de-la-peche-1",
@@ -67,12 +66,14 @@
       "lacommere43_86885",
       "lacommere43_86879",
       "illiwap_dunieres_animations-decembre-4",
-      "leprogres_haute_loire_7109f68075"
-    ],
-    "today": [
+      "leprogres_haute_loire_7109f68075",
       "illiwap_dunieres_derniere-minute-1h-pour-comprendre-l-opera-platee-a-14h30",
       "illiwap_dunieres_vigilance-jaune-neige-verglas-158",
       "leprogres_haute_loire_eba7e40c4c"
+    ],
+    "today": [
+      "illiwap_dunieres_don-de-sang-564",
+      "illiwap_comcom_decembre-haut-pays-du-velay-ca-se-passe-pres-de-chez-1"
     ],
     "upcoming": [
       "illiwap_dunieres_soiree-d-exception-micro-folie-x-opera-national-de-paris",
@@ -80,39 +81,6 @@
     ]
   },
   "all_events": [
-    {
-      "id": "leprogres_haute_loire_df73854ece",
-      "title": "Dunières. Le groupe Moulinvest a réalisé près de 100 millions d’euros de chiffre d’affaires",
-      "summary": "Le groupe Moulinvest, entre autres propriétaire de la scierie Moulin à Dunières, enregistre une augmentation de près de 5 % de son chiffre d’affaires. Il prévoit par ailleurs plusieurs investissements sur ses différents sites pour continuer de développer son…",
-      "full_content": null,
-      "is_press_excerpt": true,
-      "content_type": "news",
-      "category": "Manifestations & Vie Associative",
-      "badge": "Animation",
-      "price": null,
-      "source_id": "leprogres_haute_loire",
-      "source_name": "Le Progrès - Haute-Loire",
-      "source_url": "https://www.leprogres.fr/economie/2026/12/02/le-groupe-moulinvest-a-realise-pres-de-100-millions-d-euros-de-chiffre-d-affaires",
-      "image_url": null,
-      "dates": {
-        "start": "2026-12-02",
-        "end": null,
-        "is_period": false,
-        "bucket": "retrospective"
-      },
-      "timing": {
-        "start_time": null,
-        "end_time": null,
-        "duration_minutes": null,
-        "all_day": true,
-        "slots": []
-      },
-      "location": "Dunières",
-      "importance": "normal",
-      "has_attachment": false,
-      "attachment_type": null,
-      "attachment_data": null
-    },
     {
       "id": "lacommere43_86817",
       "title": "La magie de Noël s’invite à l’école Saint-Joseph de Dunières",
@@ -591,7 +559,7 @@
         "start": "2026-12-09",
         "end": null,
         "is_period": false,
-        "bucket": "today"
+        "bucket": "retrospective"
       },
       "timing": {
         "start_time": "01:00",
@@ -635,7 +603,7 @@
         "start": "2026-12-09",
         "end": null,
         "is_period": false,
-        "bucket": "today"
+        "bucket": "retrospective"
       },
       "timing": {
         "start_time": "03:00",
@@ -679,7 +647,7 @@
         "start": "2026-12-09",
         "end": null,
         "is_period": false,
-        "bucket": "today"
+        "bucket": "retrospective"
       },
       "timing": {
         "start_time": null,
@@ -693,6 +661,82 @@
       "has_attachment": false,
       "attachment_type": null,
       "attachment_data": null
+    },
+    {
+      "id": "illiwap_dunieres_don-de-sang-564",
+      "title": "DON DE SANG 😍",
+      "summary": "Lire la suite",
+      "full_content": "Lire la suite",
+      "is_press_excerpt": false,
+      "content_type": "event",
+      "category": "Manifestations & Vie Associative",
+      "badge": "Animation",
+      "price": null,
+      "source_id": "illiwap_dunieres",
+      "source_name": "Illiwap Mairie de Dunières",
+      "source_url": "https://station.illiwap.com/fr/public/43087/actu/don-de-sang-564",
+      "image_url": "https://station.illiwap.com/media/cache/resolve/vignette_alerte_media/uploads/alertes/documents/miniatures/6b1a5e1dccab7841696729.jpg",
+      "dates": {
+        "start": "2026-12-10",
+        "end": null,
+        "is_period": false,
+        "bucket": "today"
+      },
+      "timing": {
+        "start_time": null,
+        "end_time": null,
+        "duration_minutes": null,
+        "all_day": true,
+        "slots": []
+      },
+      "location": "Dunières / Haut Pays du Velay",
+      "importance": "normal",
+      "has_attachment": false,
+      "attachment_type": null,
+      "attachment_data": null
+    },
+    {
+      "id": "illiwap_comcom_decembre-haut-pays-du-velay-ca-se-passe-pres-de-chez-1",
+      "title": "Décembre Haut Pays du Velay, ça se passe près de chez",
+      "summary": "Fenêtres de l'Avent, marchés de Noël, embrasements d'église, train de la lettre du Père Noël, feu d'artifice … Tout le programme est dans le Calendrier des fêtes ✨ 👉 https://www.calameo.com/read/001159770cf5cbbcea781",
+      "full_content": "Fenêtres de l'Avent, marchés de Noël, embrasements d'église, train de la lettre du Père Noël, feu d'artifice …\nTout le programme est dans le Calendrier des fêtes ✨\n👉 https://www.calameo.com/read/001159770cf5cbbcea781\nSource : Haut Pays du Velay communauté\n\n[Détails extraits de la publication Calaméo]\nDocument Calaméo 'Agenda Decembre 2026' (par Haut Pays du Velay tourisme) :\nCalendrier des fêtes, décembre 2026 : Haut Pays du Velay tourisme\n\nUn calendrier de l'Avent grandeur nature à Dunières, des marchés de Noël à Riotord et Dunières, un train qui collecte les lettres du Père Noël, un feu d'artifice à Montfaucon-en-Velay le",
+      "is_press_excerpt": false,
+      "content_type": "event",
+      "category": "Manifestations & Vie Associative",
+      "badge": "Animation",
+      "price": null,
+      "source_id": "illiwap_comcom",
+      "source_name": "Illiwap Haut Pays du Velay Communauté",
+      "source_url": "https://station.illiwap.com/fr/public/haut-pays-du-velay-communaute/actu/decembre-haut-pays-du-velay-ca-se-passe-pres-de-chez-1",
+      "image_url": "https://station.illiwap.com/media/cache/resolve/vignette_alerte_media/uploads/alertes/documents/OyeKi8xwQI-AjVHzKEK89I2vLVPRQ35J.jpg",
+      "dates": {
+        "start": "2026-12-10",
+        "end": null,
+        "is_period": false,
+        "bucket": "today"
+      },
+      "timing": {
+        "start_time": null,
+        "end_time": null,
+        "duration_minutes": null,
+        "all_day": true,
+        "slots": []
+      },
+      "location": "Dunières",
+      "importance": "normal",
+      "has_attachment": true,
+      "attachment_type": "calameo",
+      "attachment_data": {
+        "type": "calameo",
+        "bkcode": "001159770cf5cbbcea781",
+        "title": "Agenda Decembre 2026",
+        "author": "Haut Pays du Velay tourisme",
+        "description": "Calendrier des fêtes, décembre 2026 : Haut Pays du Velay tourisme\n\nUn calendrier de l'Avent grandeur nature à Dunières, des marchés de Noël à Riotord et Dunières, un train qui collecte les lettres du Père Noël, un feu d'artifice à Montfaucon-en-Velay le",
+        "preview_text": "Calendrier des fêtes, décembre 2026 : Haut Pays du Velay tourisme\n\nUn calendrier de l'Avent grandeur nature à Dunières, des marchés de Noël à Riotord et Dunières, un train qui collecte les lettres du Père Noël, un feu d'artifice à Montfaucon-en-Velay le",
+        "cover_image_url": "https://i.calameoassets.com/261203115448-c6c46ca89a4253e4596dbc47d17e812c/large.jpg",
+        "enriched_text": "Document Calaméo 'Agenda Decembre 2026' (par Haut Pays du Velay tourisme) :\nCalendrier des fêtes, décembre 2026 : Haut Pays du Velay tourisme\n\nUn calendrier de l'Avent grandeur nature à Dunières, des marchés de Noël à Riotord et Dunières, un train qui collecte les lettres du Père Noël, un feu d'artifice à Montfaucon-en-Velay le",
+        "original_url": "https://www.calameo.com/read/001159770cf5cbbcea781"
+      }
     },
     {
       "id": "illiwap_dunieres_soiree-d-exception-micro-folie-x-opera-national-de-paris",
