@@ -4,8 +4,8 @@
     "commune": "Dunières",
     "code_postal": "43220",
     "intercommunalite": "Haut Pays du Velay Communauté",
-    "generated_at": "2026-12-20T11:32:02.605848+01:00",
-    "reference_date": "2026-12-20",
+    "generated_at": "2026-12-21T13:31:25.708321+01:00",
+    "reference_date": "2026-12-21",
     "degraded_mode": false,
     "sliding_window": {
       "retrospective_days": 7,
@@ -16,7 +16,7 @@
       "gemini_ok": 0,
       "gemini_fallback": 0,
       "cache_hits": 0,
-      "heuristic_only": 17
+      "heuristic_only": 16
     },
     "sources_health": {
       "illiwap_dunieres": {
@@ -36,112 +36,48 @@
       },
       "leprogres_haute_loire": {
         "name": "Le Progrès - Haute-Loire",
-        "status": "empty",
-        "fetched": 0
+        "status": "ok",
+        "fetched": 1
       }
     },
     "counts": {
-      "total_analyzed": 17,
-      "total_accepted": 15,
-      "total_rejected": 0,
-      "total_out_of_window": 8,
-      "preserved_from_previous": 6,
-      "retrospective": 13,
-      "today": 1,
-      "upcoming": 1,
-      "high_importance_today": 0
+      "total_analyzed": 16,
+      "total_accepted": 18,
+      "total_rejected": 1,
+      "total_out_of_window": 5,
+      "preserved_from_previous": 8,
+      "retrospective": 14,
+      "today": 4,
+      "upcoming": 0,
+      "high_importance_today": 1
     }
   },
   "buckets": {
     "retrospective": [
-      "lacommere43_87012",
-      "lacommere43_87011",
       "lacommere43_87029",
       "illiwap_dunieres_mairie-fermee-82",
       "illiwap_dunieres_mairie-fermee-82-1",
       "lacommere43_86798",
       "illiwap_comcom_decembre-haut-pays-du-velay-ca-se-passe-pres-de-chez-2",
       "illiwap_dunieres_don-de-sang-564-1",
-      "illiwap_dunieres_arrete-prefectoral-567",
       "lacommere43_87137",
+      "illiwap_dunieres_arrete-prefectoral-567",
       "illiwap_dunieres_info-aux-associations",
       "illiwap_dunieres_coworking-qui-nous-rejoint-en-2026-0-52",
-      "illiwap_dunieres_calendrier-de-l-avent-place-de-la-bobine-2"
-    ],
-    "today": [
+      "illiwap_dunieres_calendrier-de-l-avent-place-de-la-bobine-2",
+      "lacommere43_87185",
+      "lacommere43_87188",
       "lacommere43_87179"
     ],
-    "upcoming": [
-      "illiwap_comcom_prochain-conseil-communautaire-14-3-1"
-    ]
+    "today": [
+      "illiwap_dunieres_calendrier-de-l-avent-place-de-la-bobine-3",
+      "illiwap_comcom_prochain-conseil-communautaire-14-3-1-1",
+      "illiwap_dunieres_info-sictom-88",
+      "lacommere43_87197"
+    ],
+    "upcoming": []
   },
   "all_events": [
-    {
-      "id": "lacommere43_87012",
-      "title": "Foot, D3 : Dunières accentue son avance avant la trêve de Noël",
-      "summary": "Dunières referme l'année 2026 avec une victoire éclatante contre son voisin Riotord et accentue son avance en tête suite à la défaite de Bas-en-Basset. Riotord était sur bonne dynamique, dans la lignée de sa seconde partie de saison dernière tonitruante.",
-      "full_content": null,
-      "is_press_excerpt": true,
-      "content_type": "news",
-      "category": "Manifestations & Vie Associative",
-      "badge": "Animation",
-      "price": null,
-      "source_id": "lacommere43",
-      "source_name": "La Commère 43",
-      "source_url": "https://www.lacommere43.fr/sport/item/87012-foot-d3-dunieres-accentue-son-avance-avant-la-treve-de-noel.html",
-      "image_url": "https://www.lacommere43.fr/media/k2/items/cache/5cb8ddb8501e54c7499f4f82cb21f899_M.jpg",
-      "dates": {
-        "start": "2026-12-13",
-        "end": null,
-        "is_period": false,
-        "bucket": "retrospective"
-      },
-      "timing": {
-        "start_time": null,
-        "end_time": null,
-        "duration_minutes": null,
-        "all_day": true,
-        "slots": []
-      },
-      "location": "Dunières / Haut Pays du Velay",
-      "importance": "normal",
-      "has_attachment": false,
-      "attachment_type": null,
-      "attachment_data": null
-    },
-    {
-      "id": "lacommere43_87011",
-      "title": "Foot, D3 : Les Villettes battent Bas-en-Basset et chipent la deuxième place",
-      "summary": "Le choc entre Les Villettes et Bas-en-Basset a tourné en faveur des Villettois qui chipent la deuxième place à leur adversaire du jour. Dans le groupe C de District 3, particulièrement relevé, les places coûtent cher.",
-      "full_content": null,
-      "is_press_excerpt": true,
-      "content_type": "news",
-      "category": "Manifestations & Vie Associative",
-      "badge": "Animation",
-      "price": null,
-      "source_id": "lacommere43",
-      "source_name": "La Commère 43",
-      "source_url": "https://www.lacommere43.fr/sport/item/87011-foot-d3-les-villettes-battent-bas-en-basset-et-chipent-la-deuxieme-place.html",
-      "image_url": "https://www.lacommere43.fr/media/k2/items/cache/a07a500d8961997f8f6bc099c6e9b8ed_M.jpg",
-      "dates": {
-        "start": "2026-12-13",
-        "end": null,
-        "is_period": false,
-        "bucket": "retrospective"
-      },
-      "timing": {
-        "start_time": null,
-        "end_time": null,
-        "duration_minutes": null,
-        "all_day": true,
-        "slots": []
-      },
-      "location": "Dunières / Haut Pays du Velay",
-      "importance": "normal",
-      "has_attachment": false,
-      "attachment_type": null,
-      "attachment_data": null
-    },
     {
       "id": "lacommere43_87029",
       "title": "Riotord : un départ de feu suspect sur une voiture dans le bourg",
@@ -351,39 +287,6 @@
       "attachment_data": null
     },
     {
-      "id": "illiwap_dunieres_arrete-prefectoral-567",
-      "title": "Arrêté préfectoral",
-      "summary": "A rrêté préfectoral autorisant le conservatoire botanique du Massif central à effectuer des prospections sur des terrains privés non clos (période 2026 à 2035).",
-      "full_content": "A rrêté préfectoral autorisant le conservatoire botanique du Massif central à effectuer des prospections sur des terrains privés non clos (période 2026 à 2035).",
-      "is_press_excerpt": false,
-      "content_type": "info",
-      "category": "Travaux & Voirie",
-      "badge": "Arrêté / Travaux",
-      "price": null,
-      "source_id": "illiwap_dunieres",
-      "source_name": "Illiwap Mairie de Dunières",
-      "source_url": "https://station.illiwap.com/fr/public/43087/actu/arrete-prefectoral-567",
-      "image_url": "https://station.illiwap.com/media/cache/resolve/vignette_alerte_media/uploads/alertes/documents/miniatures/6b240e9558d8e455321142.jpg",
-      "dates": {
-        "start": "2026-12-18",
-        "end": null,
-        "is_period": false,
-        "bucket": "retrospective"
-      },
-      "timing": {
-        "start_time": null,
-        "end_time": null,
-        "duration_minutes": null,
-        "all_day": true,
-        "slots": []
-      },
-      "location": "Dunières / Haut Pays du Velay",
-      "importance": "high",
-      "has_attachment": false,
-      "attachment_type": null,
-      "attachment_data": null
-    },
-    {
       "id": "lacommere43_87137",
       "title": "Le Parlement des enfants : les élèves de l'école privée de Dunières dans la peau d'un député",
       "summary": "Dans le cadre de leur participation au Parlement des enfants, les élèves de CM1-CM2 de l’école Saint-Joseph de Dunières ont accueilli Laurent Wauquiez, député de Haute-Loire, pour un temps d’échange autour du thème \"L’accès à la culture pour tous\".",
@@ -412,6 +315,39 @@
       },
       "location": "Dunières / Haut Pays du Velay",
       "importance": "normal",
+      "has_attachment": false,
+      "attachment_type": null,
+      "attachment_data": null
+    },
+    {
+      "id": "illiwap_dunieres_arrete-prefectoral-567",
+      "title": "Arrêté préfectoral",
+      "summary": "A rrêté préfectoral autorisant le conservatoire botanique du Massif central à effectuer des prospections sur des terrains privés non clos (période 2026 à 2035).",
+      "full_content": "A rrêté préfectoral autorisant le conservatoire botanique du Massif central à effectuer des prospections sur des terrains privés non clos (période 2026 à 2035).",
+      "is_press_excerpt": false,
+      "content_type": "info",
+      "category": "Travaux & Voirie",
+      "badge": "Arrêté / Travaux",
+      "price": null,
+      "source_id": "illiwap_dunieres",
+      "source_name": "Illiwap Mairie de Dunières",
+      "source_url": "https://station.illiwap.com/fr/public/43087/actu/arrete-prefectoral-567",
+      "image_url": "https://station.illiwap.com/media/cache/resolve/vignette_alerte_media/uploads/alertes/documents/miniatures/6b240e9558d8e455321142.jpg",
+      "dates": {
+        "start": "2026-12-18",
+        "end": null,
+        "is_period": false,
+        "bucket": "retrospective"
+      },
+      "timing": {
+        "start_time": null,
+        "end_time": null,
+        "duration_minutes": null,
+        "all_day": true,
+        "slots": []
+      },
+      "location": "Dunières / Haut Pays du Velay",
+      "importance": "high",
       "has_attachment": false,
       "attachment_type": null,
       "attachment_data": null
@@ -516,6 +452,72 @@
       "attachment_data": null
     },
     {
+      "id": "lacommere43_87185",
+      "title": "Une voiture percute plusieurs arbres à Dunières : le conducteur héliporté",
+      "summary": "Un grave accident s'est produit dimanche vers 15 h 15 sur la RD501 entre Montfaucon-en-Velay et \"Malataverne\", sur la commune de Dunières. Le conducteur d'une Peugeot \"207\" a perdu le contrôle de son véhicule.",
+      "full_content": null,
+      "is_press_excerpt": true,
+      "content_type": "event",
+      "category": "Manifestations & Vie Associative",
+      "badge": "Animation",
+      "price": null,
+      "source_id": "lacommere43",
+      "source_name": "La Commère 43",
+      "source_url": "https://www.lacommere43.fr/fait-divers/item/87185-une-voiture-percute-plusieurs-arbres-a-dunieres-le-conducteur-heliporte.html",
+      "image_url": "https://www.lacommere43.fr/media/k2/items/cache/e5b3b8df4e6cbf645885dcb8f88f3bd0_M.jpg",
+      "dates": {
+        "start": "2026-12-20",
+        "end": null,
+        "is_period": false,
+        "bucket": "retrospective"
+      },
+      "timing": {
+        "start_time": "15:15",
+        "end_time": null,
+        "duration_minutes": null,
+        "all_day": false,
+        "slots": []
+      },
+      "location": "Dunières",
+      "importance": "normal",
+      "has_attachment": false,
+      "attachment_type": null,
+      "attachment_data": null
+    },
+    {
+      "id": "lacommere43_87188",
+      "title": "Saint-Just-Malmont : 16 équipes pour un tournoi de futsal complet",
+      "summary": "Dimanche, l'AS Saint-Didier/Saint-Just (qui deviendra l'AS Saint-Just-Malmont la saison prochaine) organisait son tournoi de futsal au gymnase de Saint-Just-Malmont. La compétition affichait complet avec seize équipes, représentant les clubs locaux.",
+      "full_content": null,
+      "is_press_excerpt": true,
+      "content_type": "news",
+      "category": "Manifestations & Vie Associative",
+      "badge": "Animation",
+      "price": null,
+      "source_id": "lacommere43",
+      "source_name": "La Commère 43",
+      "source_url": "https://www.lacommere43.fr/loire-semene/item/87188-saint-just-malmont-16-equipes-pour-un-tournoi-de-futsal-complet.html",
+      "image_url": "https://www.lacommere43.fr/media/k2/items/cache/a17b94be4fedb83deff3249c25b083f8_M.jpg",
+      "dates": {
+        "start": "2026-12-20",
+        "end": null,
+        "is_period": false,
+        "bucket": "retrospective"
+      },
+      "timing": {
+        "start_time": null,
+        "end_time": null,
+        "duration_minutes": null,
+        "all_day": true,
+        "slots": []
+      },
+      "location": "Gymnase de Saint-Just-Malmont",
+      "importance": "normal",
+      "has_attachment": false,
+      "attachment_type": null,
+      "attachment_data": null
+    },
+    {
       "id": "lacommere43_87179",
       "title": "Dunières : huit équipes au tournoi de futsal de Noël",
       "summary": "Samedi, le gymnase de Dunières accueillait le tournoi de foot d'avant Noël du FC Dunières. La participation était inférieure cette année. La plupart des associations duniéroises ont décliné en raison d'autres engagements.",
@@ -531,6 +533,105 @@
       "image_url": "https://www.lacommere43.fr/media/k2/items/cache/13196c9843cd5dc622ab18dfabae6002_M.jpg",
       "dates": {
         "start": "2026-12-20",
+        "end": null,
+        "is_period": false,
+        "bucket": "retrospective"
+      },
+      "timing": {
+        "start_time": null,
+        "end_time": null,
+        "duration_minutes": null,
+        "all_day": true,
+        "slots": []
+      },
+      "location": "Dunières / Haut Pays du Velay",
+      "importance": "normal",
+      "has_attachment": false,
+      "attachment_type": null,
+      "attachment_data": null
+    },
+    {
+      "id": "illiwap_dunieres_calendrier-de-l-avent-place-de-la-bobine-3",
+      "title": "Calendrier de l'avent place de la bobine.",
+      "summary": "Aujourd'hui ouverture de la 21ème fenêtre à 16h45 par Amelie manageuse de la micro folie.",
+      "full_content": "Aujourd'hui ouverture de la 21ème fenêtre à 16h45 par Amelie manageuse de la micro folie.",
+      "is_press_excerpt": false,
+      "content_type": "event",
+      "category": "Manifestations & Vie Associative",
+      "badge": "Animation",
+      "price": null,
+      "source_id": "illiwap_dunieres",
+      "source_name": "Illiwap Mairie de Dunières",
+      "source_url": "https://station.illiwap.com/fr/public/43087/actu/calendrier-de-l-avent-place-de-la-bobine-3",
+      "image_url": "https://station.illiwap.com/media/cache/resolve/vignette_alerte_media/charte_public_website/placeholder_actu_pp.png",
+      "dates": {
+        "start": "2026-12-21",
+        "end": null,
+        "is_period": false,
+        "bucket": "today"
+      },
+      "timing": {
+        "start_time": "16:45",
+        "end_time": null,
+        "duration_minutes": null,
+        "all_day": false,
+        "slots": []
+      },
+      "location": "Dunières / Haut Pays du Velay",
+      "importance": "normal",
+      "has_attachment": false,
+      "attachment_type": null,
+      "attachment_data": null
+    },
+    {
+      "id": "illiwap_comcom_prochain-conseil-communautaire-14-3-1-1",
+      "title": "Prochain Conseil Communautaire",
+      "summary": "L'ordre du jour du prochain Conseil est disponible sur le site internet : Conseil le : le lundi 21 décembre 2026 à 20h00, à Saint-Bonnet-le-Froid, Salle des 3 vallées.",
+      "full_content": "L'ordre du jour du prochain Conseil est disponible sur le site internet :\nConseil le :\nle lundi 21 décembre 2026 à 20h00, à Saint-Bonnet-le-Froid, Salle des 3 vallées.\nhttps://hautpaysduvelay-communaute.fr/2026/11/05/conseil-communautaire-10-decembre-2026/\nSource : Haut Pays du Velay communauté",
+      "is_press_excerpt": false,
+      "content_type": "info",
+      "category": "Vie Municipale & Délibérations",
+      "badge": "Conseil Municipal",
+      "price": null,
+      "source_id": "illiwap_comcom",
+      "source_name": "Illiwap Haut Pays du Velay Communauté",
+      "source_url": "https://station.illiwap.com/fr/public/haut-pays-du-velay-communaute/actu/prochain-conseil-communautaire-14-3-1-1",
+      "image_url": "https://station.illiwap.com/media/cache/resolve/vignette_alerte_media/uploads/alertes/documents/RUl1jJNFjq0uEos7VffxTcBvu58s2Fqq.jpg",
+      "dates": {
+        "start": "2026-12-21",
+        "end": null,
+        "is_period": false,
+        "bucket": "today"
+      },
+      "timing": {
+        "start_time": "20:00",
+        "end_time": null,
+        "duration_minutes": null,
+        "all_day": false,
+        "slots": []
+      },
+      "location": "Saint-Bonnet-le-Froid",
+      "importance": "high",
+      "has_attachment": false,
+      "attachment_type": null,
+      "attachment_data": null
+    },
+    {
+      "id": "illiwap_dunieres_info-sictom-88",
+      "title": "INFO SICTOM",
+      "summary": "Lire la suite",
+      "full_content": "Lire la suite",
+      "is_press_excerpt": false,
+      "content_type": "event",
+      "category": "Manifestations & Vie Associative",
+      "badge": "Animation",
+      "price": null,
+      "source_id": "illiwap_dunieres",
+      "source_name": "Illiwap Mairie de Dunières",
+      "source_url": "https://station.illiwap.com/fr/public/43087/actu/info-sictom-88",
+      "image_url": "https://station.illiwap.com/media/cache/resolve/vignette_alerte_media/uploads/alertes/documents/UrgyycMeXZBRTmswJn7EJmPKr1oj1Gx8YAHnMS6rvsQ.png",
+      "dates": {
+        "start": "2026-12-21",
         "end": null,
         "is_period": false,
         "bucket": "today"
@@ -549,34 +650,34 @@
       "attachment_data": null
     },
     {
-      "id": "illiwap_comcom_prochain-conseil-communautaire-14-3-1",
-      "title": "Prochain Conseil Communautaire",
-      "summary": "L'ordre du jour du prochain Conseil est disponible sur le site internet : Conseil le : le lundi 21 décembre 2026 à 20h00, à Saint-Bonnet-le-Froid, Salle des 3 vallées.",
-      "full_content": "L'ordre du jour du prochain Conseil est disponible sur le site internet :\nConseil le :\nle lundi 21 décembre 2026 à 20h00, à Saint-Bonnet-le-Froid, Salle des 3 vallées.\nhttps://hautpaysduvelay-communaute.fr/2026/11/05/conseil-communautaire-10-decembre-2026/\nSource : Haut Pays du Velay communauté",
-      "is_press_excerpt": false,
-      "content_type": "info",
-      "category": "Vie Municipale & Délibérations",
-      "badge": "Conseil Municipal",
+      "id": "lacommere43_87197",
+      "title": "Un dernier cours de karaté en famille au Seijitsu dojo de Dunières",
+      "summary": "Pour clore l'année 2026 en beauté, le Seijitsu dojo de Dunières a accueilli vendredi un cours de karaté pas tout à fait comme les autres. Parents, frères et sœurs ont pris part à ce dernier entraînement aux côtés des karatekas.",
+      "full_content": null,
+      "is_press_excerpt": true,
+      "content_type": "news",
+      "category": "Manifestations & Vie Associative",
+      "badge": "Animation",
       "price": null,
-      "source_id": "illiwap_comcom",
-      "source_name": "Illiwap Haut Pays du Velay Communauté",
-      "source_url": "https://station.illiwap.com/fr/public/haut-pays-du-velay-communaute/actu/prochain-conseil-communautaire-14-3-1",
-      "image_url": "https://station.illiwap.com/media/cache/resolve/vignette_alerte_media/uploads/alertes/documents/AdGRmNQD5k8uuQBUJAUvlx4vJ1Scqcf75DAgkUtSgJE.jpg",
+      "source_id": "lacommere43",
+      "source_name": "La Commère 43",
+      "source_url": "https://www.lacommere43.fr/pays-de-montfaucon/item/87197-un-dernier-cours-de-karate-en-famille-au-seijitsu-dojo-de-dunieres.html",
+      "image_url": "https://www.lacommere43.fr/media/k2/items/cache/43f9f458240178bacd4db87c17b2736d_M.jpg",
       "dates": {
         "start": "2026-12-21",
         "end": null,
         "is_period": false,
-        "bucket": "upcoming"
+        "bucket": "today"
       },
       "timing": {
-        "start_time": "20:00",
+        "start_time": null,
         "end_time": null,
         "duration_minutes": null,
-        "all_day": false,
+        "all_day": true,
         "slots": []
       },
-      "location": "Saint-Bonnet-le-Froid",
-      "importance": "high",
+      "location": "Dunières / Haut Pays du Velay",
+      "importance": "normal",
       "has_attachment": false,
       "attachment_type": null,
       "attachment_data": null
