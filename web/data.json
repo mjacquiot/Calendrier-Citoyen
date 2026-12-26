@@ -4,8 +4,8 @@
     "commune": "Dunières",
     "code_postal": "43220",
     "intercommunalite": "Haut Pays du Velay Communauté",
-    "generated_at": "2026-12-25T12:53:57.164713+01:00",
-    "reference_date": "2026-12-25",
+    "generated_at": "2026-12-26T12:23:45.368794+01:00",
+    "reference_date": "2026-12-26",
     "degraded_mode": false,
     "sliding_window": {
       "retrospective_days": 7,
@@ -42,22 +42,18 @@
     },
     "counts": {
       "total_analyzed": 16,
-      "total_accepted": 26,
+      "total_accepted": 23,
       "total_rejected": 0,
-      "total_out_of_window": 4,
-      "preserved_from_previous": 14,
-      "retrospective": 22,
-      "today": 3,
-      "upcoming": 1,
+      "total_out_of_window": 5,
+      "preserved_from_previous": 12,
+      "retrospective": 21,
+      "today": 0,
+      "upcoming": 2,
       "high_importance_today": 0
     }
   },
   "buckets": {
     "retrospective": [
-      "lacommere43_87137",
-      "illiwap_dunieres_arrete-prefectoral-567",
-      "illiwap_dunieres_info-aux-associations",
-      "illiwap_dunieres_coworking-qui-nous-rejoint-en-2026-0-52",
       "illiwap_dunieres_calendrier-de-l-avent-place-de-la-bobine-2",
       "lacommere43_87185",
       "lacommere43_87188",
@@ -72,153 +68,21 @@
       "illiwap_dunieres_calendrier-de-l-avant-place-de-la-bobine-2",
       "illiwap_dunieres_coupure-d-eau-rue-du-onze-novembre-rue-du-8-mai-24-12-26",
       "illiwap_dunieres_calendrier-de-l-avant-place-de-la-bobine-3",
-      "illiwap_dunieres_info-abonnes-suite-a-coupures-d-eau",
       "illiwap_comcom_decembre-haut-pays-du-velay-ca-se-passe-pres-de-chez-3",
+      "illiwap_dunieres_info-abonnes-suite-a-coupures-d-eau",
       "illiwap_dunieres_don-de-sang-564-1-1",
-      "leprogres_haute_loire_0bb035bedc"
-    ],
-    "today": [
+      "leprogres_haute_loire_0bb035bedc",
       "illiwap_dunieres_joyeux-noel-111",
       "lacommere43_87237",
       "illiwap_dunieres_marche-hebdomadaire-du-vendredi-21"
     ],
+    "today": [],
     "upcoming": [
-      "illiwap_comcom_ev_calendrier-des-fetes-de-decembre-2026"
+      "illiwap_comcom_ev_calendrier-des-fetes-de-decembre-2026",
+      "illiwap_dunieres_haut-pays-du-velay-2-postes-a-pourvoir-3"
     ]
   },
   "all_events": [
-    {
-      "id": "lacommere43_87137",
-      "title": "Le Parlement des enfants : les élèves de l'école privée de Dunières dans la peau d'un député",
-      "summary": "Dans le cadre de leur participation au Parlement des enfants, les élèves de CM1-CM2 de l’école Saint-Joseph de Dunières ont accueilli Laurent Wauquiez, député de Haute-Loire, pour un temps d’échange autour du thème \"L’accès à la culture pour tous\".",
-      "full_content": null,
-      "is_press_excerpt": true,
-      "content_type": "news",
-      "category": "Enfance & Jeunesse",
-      "badge": "Enfance",
-      "price": null,
-      "source_id": "lacommere43",
-      "source_name": "La Commère 43",
-      "source_url": "https://www.lacommere43.fr/pays-de-montfaucon/item/87137-le-parlement-des-enfants-les-eleves-de-saint-joseph-dans-la-peau-d-un-depute.html",
-      "image_url": "https://www.lacommere43.fr/media/k2/items/cache/ece16772dd083a94c13c146e3fafe094_M.jpg",
-      "dates": {
-        "start": "2026-12-18",
-        "end": null,
-        "is_period": false,
-        "bucket": "retrospective"
-      },
-      "timing": {
-        "start_time": null,
-        "end_time": null,
-        "duration_minutes": null,
-        "all_day": true,
-        "slots": []
-      },
-      "location": "Dunières / Haut Pays du Velay",
-      "importance": "normal",
-      "has_attachment": false,
-      "attachment_type": null,
-      "attachment_data": null
-    },
-    {
-      "id": "illiwap_dunieres_arrete-prefectoral-567",
-      "title": "Arrêté préfectoral",
-      "summary": "A rrêté préfectoral autorisant le conservatoire botanique du Massif central à effectuer des prospections sur des terrains privés non clos (période 2026 à 2035).",
-      "full_content": "A rrêté préfectoral autorisant le conservatoire botanique du Massif central à effectuer des prospections sur des terrains privés non clos (période 2026 à 2035).",
-      "is_press_excerpt": false,
-      "content_type": "info",
-      "category": "Travaux & Voirie",
-      "badge": "Arrêté / Travaux",
-      "price": null,
-      "source_id": "illiwap_dunieres",
-      "source_name": "Illiwap Mairie de Dunières",
-      "source_url": "https://station.illiwap.com/fr/public/43087/actu/arrete-prefectoral-567",
-      "image_url": "https://station.illiwap.com/media/cache/resolve/vignette_alerte_media/uploads/alertes/documents/miniatures/6b240e9558d8e455321142.jpg",
-      "dates": {
-        "start": "2026-12-18",
-        "end": null,
-        "is_period": false,
-        "bucket": "retrospective"
-      },
-      "timing": {
-        "start_time": null,
-        "end_time": null,
-        "duration_minutes": null,
-        "all_day": true,
-        "slots": []
-      },
-      "location": "Dunières / Haut Pays du Velay",
-      "importance": "high",
-      "has_attachment": false,
-      "attachment_type": null,
-      "attachment_data": null
-    },
-    {
-      "id": "illiwap_dunieres_info-aux-associations",
-      "title": "INFO AUX ASSOCIATIONS",
-      "summary": "Lire la suite",
-      "full_content": "Lire la suite",
-      "is_press_excerpt": false,
-      "content_type": "event",
-      "category": "Manifestations & Vie Associative",
-      "badge": "Animation",
-      "price": null,
-      "source_id": "illiwap_dunieres",
-      "source_name": "Illiwap Mairie de Dunières",
-      "source_url": "https://station.illiwap.com/fr/public/43087/actu/info-aux-associations",
-      "image_url": "https://station.illiwap.com/media/cache/resolve/vignette_alerte_media/uploads/alertes/documents/Z9aFLjph3IczhpOZ4eIIYJXUkIyIvxytDy6w7PSkvrk.png",
-      "dates": {
-        "start": "2026-12-18",
-        "end": null,
-        "is_period": false,
-        "bucket": "retrospective"
-      },
-      "timing": {
-        "start_time": null,
-        "end_time": null,
-        "duration_minutes": null,
-        "all_day": true,
-        "slots": []
-      },
-      "location": "Dunières / Haut Pays du Velay",
-      "importance": "normal",
-      "has_attachment": false,
-      "attachment_type": null,
-      "attachment_data": null
-    },
-    {
-      "id": "illiwap_dunieres_coworking-qui-nous-rejoint-en-2026-0-52",
-      "title": "Coworking : Qui nous rejoint en 2026 ?",
-      "summary": "Il n'en reste plus qu'un! Bureau privatif de 18m2 Meublé ou vide,",
-      "full_content": "Il n'en reste plus qu'un!\nBureau privatif de 18m2\nMeublé ou vide,\nSolo ou en équipe,\nPour quelques jours pour tester ou au mois pour rejoindre les professionnels déjà installés dans le pôle entreprises.\n------\nPour ceux et celles qui en ont assez de travailler solo : Des places sont encore disponibles en openspace ! Une formule simple et flexible qui s'adapte à vos besoins : à la carte ou au forfait, c'est vous qui choisissez.\nPour plus d'informations, contactez-nous !\nlabobine@dunieres43.fr 07 50 72 48 77\nSource : Mairie de Dunières",
-      "is_press_excerpt": false,
-      "content_type": "event",
-      "category": "Manifestations & Vie Associative",
-      "badge": "Animation",
-      "price": null,
-      "source_id": "illiwap_dunieres",
-      "source_name": "Illiwap Mairie de Dunières",
-      "source_url": "https://station.illiwap.com/fr/public/43087/actu/coworking-qui-nous-rejoint-en-2026-0-52",
-      "image_url": "https://station.illiwap.com/media/cache/resolve/vignette_alerte_media/uploads/alertes/documents/5kX5m80N1dFYP3ilPVdhmm1msJDsxxL4.png",
-      "dates": {
-        "start": "2026-12-18",
-        "end": null,
-        "is_period": false,
-        "bucket": "retrospective"
-      },
-      "timing": {
-        "start_time": null,
-        "end_time": null,
-        "duration_minutes": null,
-        "all_day": true,
-        "slots": []
-      },
-      "location": "Dunières / Haut Pays du Velay",
-      "importance": "normal",
-      "has_attachment": false,
-      "attachment_type": null,
-      "attachment_data": null
-    },
     {
       "id": "illiwap_dunieres_calendrier-de-l-avent-place-de-la-bobine-2",
       "title": "Calendrier de l'avent place de la bobine.",
@@ -682,39 +546,6 @@
       "attachment_data": null
     },
     {
-      "id": "illiwap_dunieres_info-abonnes-suite-a-coupures-d-eau",
-      "title": "INFO abonnés suite à coupures d'eau",
-      "summary": "INFO abonnés suite à coupures d'eau",
-      "full_content": "INFO abonnés suite à coupures d'eau",
-      "is_press_excerpt": false,
-      "content_type": "event",
-      "category": "Manifestations & Vie Associative",
-      "badge": "Animation",
-      "price": null,
-      "source_id": "illiwap_dunieres",
-      "source_name": "Illiwap Mairie de Dunières",
-      "source_url": "https://station.illiwap.com/fr/public/43087/actu/info-abonnes-suite-a-coupures-d-eau",
-      "image_url": "https://station.illiwap.com/media/cache/resolve/vignette_alerte_media/uploads/alertes/documents/3Hw2xJX5jaE0iuz2loWm4kvUQJBeZzUJmhqwM7JK0mQ.JPG",
-      "dates": {
-        "start": "2026-12-24",
-        "end": null,
-        "is_period": false,
-        "bucket": "retrospective"
-      },
-      "timing": {
-        "start_time": null,
-        "end_time": null,
-        "duration_minutes": null,
-        "all_day": true,
-        "slots": []
-      },
-      "location": "Dunières / Haut Pays du Velay",
-      "importance": "normal",
-      "has_attachment": false,
-      "attachment_type": null,
-      "attachment_data": null
-    },
-    {
       "id": "illiwap_comcom_decembre-haut-pays-du-velay-ca-se-passe-pres-de-chez-3",
       "title": "Décembre Haut Pays du Velay, ça se passe près de chez",
       "summary": "Fenêtres de l'Avent, marchés de Noël, embrasements d'église, train de la lettre du Père Noël, feu d'artifice … Tout le programme est dans le Calendrier des fêtes ✨ 👉 https://www.calameo.com/read/001159770cf5cbbcea781",
@@ -756,6 +587,39 @@
         "enriched_text": "Document Calaméo 'Agenda Decembre 2026' (par Haut Pays du Velay tourisme) :\nCalendrier des fêtes, décembre 2026 : Haut Pays du Velay tourisme\n\nUn calendrier de l'Avent grandeur nature à Dunières, des marchés de Noël à Riotord et Dunières, un train qui collecte les lettres du Père Noël, un feu d'artifice à Montfaucon-en-Velay le",
         "original_url": "https://www.calameo.com/read/001159770cf5cbbcea781"
       }
+    },
+    {
+      "id": "illiwap_dunieres_info-abonnes-suite-a-coupures-d-eau",
+      "title": "INFO abonnés suite à coupures d'eau",
+      "summary": "INFO abonnés suite à coupures d'eau",
+      "full_content": "INFO abonnés suite à coupures d'eau",
+      "is_press_excerpt": false,
+      "content_type": "event",
+      "category": "Manifestations & Vie Associative",
+      "badge": "Animation",
+      "price": null,
+      "source_id": "illiwap_dunieres",
+      "source_name": "Illiwap Mairie de Dunières",
+      "source_url": "https://station.illiwap.com/fr/public/43087/actu/info-abonnes-suite-a-coupures-d-eau",
+      "image_url": "https://station.illiwap.com/media/cache/resolve/vignette_alerte_media/uploads/alertes/documents/3Hw2xJX5jaE0iuz2loWm4kvUQJBeZzUJmhqwM7JK0mQ.JPG",
+      "dates": {
+        "start": "2026-12-24",
+        "end": null,
+        "is_period": false,
+        "bucket": "retrospective"
+      },
+      "timing": {
+        "start_time": null,
+        "end_time": null,
+        "duration_minutes": null,
+        "all_day": true,
+        "slots": []
+      },
+      "location": "Dunières / Haut Pays du Velay",
+      "importance": "normal",
+      "has_attachment": false,
+      "attachment_type": null,
+      "attachment_data": null
     },
     {
       "id": "illiwap_dunieres_don-de-sang-564-1-1",
@@ -841,7 +705,7 @@
         "start": "2026-12-25",
         "end": null,
         "is_period": false,
-        "bucket": "today"
+        "bucket": "retrospective"
       },
       "timing": {
         "start_time": null,
@@ -874,7 +738,7 @@
         "start": "2026-12-25",
         "end": null,
         "is_period": false,
-        "bucket": "today"
+        "bucket": "retrospective"
       },
       "timing": {
         "start_time": null,
@@ -907,7 +771,7 @@
         "start": "2026-12-25",
         "end": null,
         "is_period": false,
-        "bucket": "today"
+        "bucket": "retrospective"
       },
       "timing": {
         "start_time": null,
@@ -964,6 +828,39 @@
         "enriched_text": "Document Calaméo 'Agenda Decembre 2026' (par Haut Pays du Velay tourisme) :\nCalendrier des fêtes, décembre 2026 : Haut Pays du Velay tourisme\n\nUn calendrier de l'Avent grandeur nature à Dunières, des marchés de Noël à Riotord et Dunières, un train qui collecte les lettres du Père Noël, un feu d'artifice à Montfaucon-en-Velay le",
         "original_url": "https://www.calameo.com/read/001159770cf5cbbcea781"
       }
+    },
+    {
+      "id": "illiwap_dunieres_haut-pays-du-velay-2-postes-a-pourvoir-3",
+      "title": "Haut Pays du Velay - 2 postes à pourvoir",
+      "summary": "2 postes à pourvoir au 1er janvier. 📣 Haut Pays du Velay communauté recrute pour deux postes très différents, à pourvoir au 1er janvier 2027. 🏊 Agent d'accueil et d'entretien, piscine intercommunale de Dunières",
+      "full_content": "2 postes à pourvoir au 1er janvier. 📣\nHaut Pays du Velay communauté recrute pour deux postes très différents, à pourvoir au 1er janvier 2027.\n🏊 Agent d'accueil et d'entretien, piscine intercommunale de Dunières\nAccueil du public, encaissement des entrées, entretien des locaux, au sein d'une équipe de 6 personnes (3 maîtres-nageurs et 3 agents d'accueil et d'entretien). Il faut savoir nager.\nCDD du 1er janvier au 31 mars 2027, renouvelable. 24 h par semaine en moyenne, un week-end sur trois.\n🚐 Agent social, portage de repas à domicile\nUn lundi par semaine, de 6h30 à 12h20, avec des remplacements en mai, août et décembre. En moyenne 35 repas livrés sur une tournée de 80 km, et surtout le lien avec les personnes âgées chez qui vous passez. Le permis B est indispensable. Un bon complément de salaire, que l'on soit actif ou retraité.\nRémunération selon la grille de la fonction publique territoriale pour les deux postes.\nCandidature : lettre de motivation et CV\n✉️ personnel@hautpaysduvelay.fr\n📮 Haut Pays du Velay communauté, 37 rue Centrale, 43290 Montfaucon/Velay\n📞 Renseignements : service Ressources humaines, 04 71 65 74 14\n👉 Partagez à quelqu'un qui cherche un emploi près de Dunières ou un complément d'activité le lundi matin.\nINFOS :\nhttps://hautpaysduvelay-communaute.fr/2026/12/09/emploi-poste-en-complement-dactivite-une-matinee-par-semaine/\nhttps://hautpaysduvelay-communaute.fr/2026/12/09/emploi-poste-en-complement-dactivite-une-matinee-par-semaine/\nSource : Mairie de Dunières",
+      "is_press_excerpt": false,
+      "content_type": "event",
+      "category": "Manifestations & Vie Associative",
+      "badge": "Animation",
+      "price": null,
+      "source_id": "illiwap_dunieres",
+      "source_name": "Illiwap Mairie de Dunières",
+      "source_url": "https://station.illiwap.com/fr/public/43087/actu/haut-pays-du-velay-2-postes-a-pourvoir-3",
+      "image_url": "https://station.illiwap.com/media/cache/resolve/vignette_alerte_media/uploads/alertes/documents/4gsrx3az-ZdLIF2JbAXIBp38GT6UiVkY.jpg",
+      "dates": {
+        "start": "2027-01-01",
+        "end": "2027-03-31",
+        "is_period": true,
+        "bucket": "upcoming"
+      },
+      "timing": {
+        "start_time": "06:30",
+        "end_time": "12:20",
+        "duration_minutes": 350,
+        "all_day": false,
+        "slots": []
+      },
+      "location": "Dunières / Haut Pays du Velay",
+      "importance": "normal",
+      "has_attachment": false,
+      "attachment_type": null,
+      "attachment_data": null
     }
   ]
 }
