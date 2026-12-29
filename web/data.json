@@ -4,8 +4,8 @@
     "commune": "Dunières",
     "code_postal": "43220",
     "intercommunalite": "Haut Pays du Velay Communauté",
-    "generated_at": "2026-12-28T14:50:34.620825+01:00",
-    "reference_date": "2026-12-28",
+    "generated_at": "2026-12-29T14:14:34.293217+01:00",
+    "reference_date": "2026-12-29",
     "degraded_mode": false,
     "sliding_window": {
       "retrospective_days": 7,
@@ -16,7 +16,7 @@
       "gemini_ok": 0,
       "gemini_fallback": 0,
       "cache_hits": 0,
-      "heuristic_only": 15
+      "heuristic_only": 16
     },
     "sources_health": {
       "illiwap_dunieres": {
@@ -41,12 +41,12 @@
       }
     },
     "counts": {
-      "total_analyzed": 15,
-      "total_accepted": 21,
+      "total_analyzed": 16,
+      "total_accepted": 18,
       "total_rejected": 1,
-      "total_out_of_window": 6,
-      "preserved_from_previous": 13,
-      "retrospective": 17,
+      "total_out_of_window": 8,
+      "preserved_from_previous": 11,
+      "retrospective": 14,
       "today": 1,
       "upcoming": 3,
       "high_importance_today": 0
@@ -54,10 +54,6 @@
   },
   "buckets": {
     "retrospective": [
-      "illiwap_dunieres_calendrier-de-l-avent-place-de-la-bobine-3",
-      "illiwap_comcom_prochain-conseil-communautaire-14-3-1-1",
-      "lacommere43_87197",
-      "illiwap_dunieres_info-sictom-88",
       "illiwap_dunieres_calendrier-de-l-avant-place-de-la-bobine-1",
       "illiwap_dunieres_mairie-fermee-214",
       "lacommere43_87244",
@@ -70,150 +66,19 @@
       "leprogres_haute_loire_0bb035bedc",
       "lacommere43_87237",
       "illiwap_dunieres_joyeux-noel-111",
-      "illiwap_dunieres_marche-hebdomadaire-du-vendredi-21"
+      "illiwap_dunieres_marche-hebdomadaire-du-vendredi-21",
+      "illiwap_dunieres_info-sictom-88-1"
     ],
     "today": [
-      "illiwap_dunieres_info-sictom-88-1"
+      "illiwap_dunieres_mairie-fermee-214-1"
     ],
     "upcoming": [
       "illiwap_comcom_ev_calendrier-des-fetes-de-decembre-2026",
-      "illiwap_dunieres_haut-pays-du-velay-2-postes-a-pourvoir-3",
+      "illiwap_dunieres_haut-pays-du-velay-2-postes-a-pourvoir-4",
       "illiwap_dunieres_collecte-des-ordures-menageres-377-2"
     ]
   },
   "all_events": [
-    {
-      "id": "illiwap_dunieres_calendrier-de-l-avent-place-de-la-bobine-3",
-      "title": "Calendrier de l'avent place de la bobine.",
-      "summary": "Aujourd'hui ouverture de la 21ème fenêtre à 16h45 par Amelie manageuse de la micro folie.",
-      "full_content": "Aujourd'hui ouverture de la 21ème fenêtre à 16h45 par Amelie manageuse de la micro folie.",
-      "is_press_excerpt": false,
-      "content_type": "event",
-      "category": "Manifestations & Vie Associative",
-      "badge": "Animation",
-      "price": null,
-      "source_id": "illiwap_dunieres",
-      "source_name": "Illiwap Mairie de Dunières",
-      "source_url": "https://station.illiwap.com/fr/public/43087/actu/calendrier-de-l-avent-place-de-la-bobine-3",
-      "image_url": "https://station.illiwap.com/media/cache/resolve/vignette_alerte_media/charte_public_website/placeholder_actu_pp.png",
-      "dates": {
-        "start": "2026-12-21",
-        "end": null,
-        "is_period": false,
-        "bucket": "retrospective"
-      },
-      "timing": {
-        "start_time": "16:45",
-        "end_time": null,
-        "duration_minutes": null,
-        "all_day": false,
-        "slots": []
-      },
-      "location": "Dunières / Haut Pays du Velay",
-      "importance": "normal",
-      "has_attachment": false,
-      "attachment_type": null,
-      "attachment_data": null
-    },
-    {
-      "id": "illiwap_comcom_prochain-conseil-communautaire-14-3-1-1",
-      "title": "Prochain Conseil Communautaire",
-      "summary": "L'ordre du jour du prochain Conseil est disponible sur le site internet : Conseil le : le lundi 21 décembre 2026 à 20h00, à Saint-Bonnet-le-Froid, Salle des 3 vallées.",
-      "full_content": "L'ordre du jour du prochain Conseil est disponible sur le site internet :\nConseil le :\nle lundi 21 décembre 2026 à 20h00, à Saint-Bonnet-le-Froid, Salle des 3 vallées.\nhttps://hautpaysduvelay-communaute.fr/2026/11/05/conseil-communautaire-10-decembre-2026/\nSource : Haut Pays du Velay communauté",
-      "is_press_excerpt": false,
-      "content_type": "info",
-      "category": "Vie Municipale & Délibérations",
-      "badge": "Conseil Municipal",
-      "price": null,
-      "source_id": "illiwap_comcom",
-      "source_name": "Illiwap Haut Pays du Velay Communauté",
-      "source_url": "https://station.illiwap.com/fr/public/haut-pays-du-velay-communaute/actu/prochain-conseil-communautaire-14-3-1-1",
-      "image_url": "https://station.illiwap.com/media/cache/resolve/vignette_alerte_media/uploads/alertes/documents/RUl1jJNFjq0uEos7VffxTcBvu58s2Fqq.jpg",
-      "dates": {
-        "start": "2026-12-21",
-        "end": null,
-        "is_period": false,
-        "bucket": "retrospective"
-      },
-      "timing": {
-        "start_time": "20:00",
-        "end_time": null,
-        "duration_minutes": null,
-        "all_day": false,
-        "slots": []
-      },
-      "location": "Saint-Bonnet-le-Froid",
-      "importance": "high",
-      "has_attachment": false,
-      "attachment_type": null,
-      "attachment_data": null
-    },
-    {
-      "id": "lacommere43_87197",
-      "title": "Un dernier cours de karaté en famille au Seijitsu dojo de Dunières",
-      "summary": "Pour clore l'année 2026 en beauté, le Seijitsu dojo de Dunières a accueilli vendredi un cours de karaté pas tout à fait comme les autres. Parents, frères et sœurs ont pris part à ce dernier entraînement aux côtés des karatekas.",
-      "full_content": null,
-      "is_press_excerpt": true,
-      "content_type": "news",
-      "category": "Manifestations & Vie Associative",
-      "badge": "Animation",
-      "price": null,
-      "source_id": "lacommere43",
-      "source_name": "La Commère 43",
-      "source_url": "https://www.lacommere43.fr/pays-de-montfaucon/item/87197-un-dernier-cours-de-karate-en-famille-au-seijitsu-dojo-de-dunieres.html",
-      "image_url": "https://www.lacommere43.fr/media/k2/items/cache/43f9f458240178bacd4db87c17b2736d_M.jpg",
-      "dates": {
-        "start": "2026-12-21",
-        "end": null,
-        "is_period": false,
-        "bucket": "retrospective"
-      },
-      "timing": {
-        "start_time": null,
-        "end_time": null,
-        "duration_minutes": null,
-        "all_day": true,
-        "slots": []
-      },
-      "location": "Dunières / Haut Pays du Velay",
-      "importance": "normal",
-      "has_attachment": false,
-      "attachment_type": null,
-      "attachment_data": null
-    },
-    {
-      "id": "illiwap_dunieres_info-sictom-88",
-      "title": "INFO SICTOM",
-      "summary": "Lire la suite",
-      "full_content": "Lire la suite",
-      "is_press_excerpt": false,
-      "content_type": "event",
-      "category": "Manifestations & Vie Associative",
-      "badge": "Animation",
-      "price": null,
-      "source_id": "illiwap_dunieres",
-      "source_name": "Illiwap Mairie de Dunières",
-      "source_url": "https://station.illiwap.com/fr/public/43087/actu/info-sictom-88",
-      "image_url": "https://station.illiwap.com/media/cache/resolve/vignette_alerte_media/uploads/alertes/documents/UrgyycMeXZBRTmswJn7EJmPKr1oj1Gx8YAHnMS6rvsQ.png",
-      "dates": {
-        "start": "2026-12-21",
-        "end": null,
-        "is_period": false,
-        "bucket": "retrospective"
-      },
-      "timing": {
-        "start_time": null,
-        "end_time": null,
-        "duration_minutes": null,
-        "all_day": true,
-        "slots": []
-      },
-      "location": "Dunières / Haut Pays du Velay",
-      "importance": "normal",
-      "has_attachment": false,
-      "attachment_type": null,
-      "attachment_data": null
-    },
     {
       "id": "illiwap_dunieres_calendrier-de-l-avant-place-de-la-bobine-1",
       "title": "Calendrier de l'avant place de la bobine.",
@@ -671,6 +536,39 @@
         "start": "2026-12-28",
         "end": null,
         "is_period": false,
+        "bucket": "retrospective"
+      },
+      "timing": {
+        "start_time": null,
+        "end_time": null,
+        "duration_minutes": null,
+        "all_day": true,
+        "slots": []
+      },
+      "location": "Dunières / Haut Pays du Velay",
+      "importance": "normal",
+      "has_attachment": false,
+      "attachment_type": null,
+      "attachment_data": null
+    },
+    {
+      "id": "illiwap_dunieres_mairie-fermee-214-1",
+      "title": "Mairie fermée",
+      "summary": "Source : Mairie de Dunières",
+      "full_content": "Source : Mairie de Dunières",
+      "is_press_excerpt": false,
+      "content_type": "event",
+      "category": "Manifestations & Vie Associative",
+      "badge": "Animation",
+      "price": null,
+      "source_id": "illiwap_dunieres",
+      "source_name": "Illiwap Mairie de Dunières",
+      "source_url": "https://station.illiwap.com/fr/public/43087/actu/mairie-fermee-214-1",
+      "image_url": "https://station.illiwap.com/media/cache/resolve/vignette_alerte_media/uploads/alertes/documents/miniatures/UgIFUz4drYeY5Vd7IzpNpq7QC1PCTY6r.jpg",
+      "dates": {
+        "start": "2026-12-29",
+        "end": null,
+        "is_period": false,
         "bucket": "today"
       },
       "timing": {
@@ -730,7 +628,7 @@
       }
     },
     {
-      "id": "illiwap_dunieres_haut-pays-du-velay-2-postes-a-pourvoir-3",
+      "id": "illiwap_dunieres_haut-pays-du-velay-2-postes-a-pourvoir-4",
       "title": "Haut Pays du Velay - 2 postes à pourvoir",
       "summary": "2 postes à pourvoir au 1er janvier. 📣 Haut Pays du Velay communauté recrute pour deux postes très différents, à pourvoir au 1er janvier 2027. 🏊 Agent d'accueil et d'entretien, piscine intercommunale de Dunières",
       "full_content": "2 postes à pourvoir au 1er janvier. 📣\nHaut Pays du Velay communauté recrute pour deux postes très différents, à pourvoir au 1er janvier 2027.\n🏊 Agent d'accueil et d'entretien, piscine intercommunale de Dunières\nAccueil du public, encaissement des entrées, entretien des locaux, au sein d'une équipe de 6 personnes (3 maîtres-nageurs et 3 agents d'accueil et d'entretien). Il faut savoir nager.\nCDD du 1er janvier au 31 mars 2027, renouvelable. 24 h par semaine en moyenne, un week-end sur trois.\n🚐 Agent social, portage de repas à domicile\nUn lundi par semaine, de 6h30 à 12h20, avec des remplacements en mai, août et décembre. En moyenne 35 repas livrés sur une tournée de 80 km, et surtout le lien avec les personnes âgées chez qui vous passez. Le permis B est indispensable. Un bon complément de salaire, que l'on soit actif ou retraité.\nRémunération selon la grille de la fonction publique territoriale pour les deux postes.\nCandidature : lettre de motivation et CV\n✉️ personnel@hautpaysduvelay.fr\n📮 Haut Pays du Velay communauté, 37 rue Centrale, 43290 Montfaucon/Velay\n📞 Renseignements : service Ressources humaines, 04 71 65 74 14\n👉 Partagez à quelqu'un qui cherche un emploi près de Dunières ou un complément d'activité le lundi matin.\nINFOS :\nhttps://hautpaysduvelay-communaute.fr/2026/12/09/emploi-poste-en-complement-dactivite-une-matinee-par-semaine/\nhttps://hautpaysduvelay-communaute.fr/2026/12/09/emploi-poste-en-complement-dactivite-une-matinee-par-semaine/\nSource : Mairie de Dunières",
@@ -741,8 +639,8 @@
       "price": null,
       "source_id": "illiwap_dunieres",
       "source_name": "Illiwap Mairie de Dunières",
-      "source_url": "https://station.illiwap.com/fr/public/43087/actu/haut-pays-du-velay-2-postes-a-pourvoir-3",
-      "image_url": "https://station.illiwap.com/media/cache/resolve/vignette_alerte_media/uploads/alertes/documents/4gsrx3az-ZdLIF2JbAXIBp38GT6UiVkY.jpg",
+      "source_url": "https://station.illiwap.com/fr/public/43087/actu/haut-pays-du-velay-2-postes-a-pourvoir-4",
+      "image_url": "https://station.illiwap.com/media/cache/resolve/vignette_alerte_media/uploads/alertes/documents/ZEdWFF1NYQTxWEyAuIu7qIZnTZjdPPoT.jpg",
       "dates": {
         "start": "2027-01-01",
         "end": "2027-03-31",
